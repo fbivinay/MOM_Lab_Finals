@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:41:38.115Z",
+  "generatedAt": "2026-12-08T11:03:46.672Z",
   "sources": [
     {
       "company": "Target",
@@ -13,7 +13,7 @@
       "platform": "Phenom",
       "url": "https://talent.lowes.com/in/en",
       "ok": true,
-      "jobs": 6
+      "jobs": 7
     },
     {
       "company": "TJX",
@@ -69,7 +69,7 @@
       "platform": "SmartRecruiters",
       "url": "https://careers.smartrecruiters.com/NielsenIQ",
       "ok": true,
-      "jobs": 7
+      "jobs": 5
     },
     {
       "company": "dunnhumby",
@@ -182,13 +182,53 @@
       "forFreshers": "no",
       "employmentType": "Full-time",
       "salary": null,
-      "postedAt": "2026-12-07",
+      "postedAt": "2026-12-08",
       "deadline": null,
       "location": "Bengaluru, India",
       "url": "https://talent.lowes.com/in/en/job/JR-02651153/Analyst-Supply-Chain",
       "source": "Phenom",
       "collectedAt": "2026-10-30T06:06:39.215Z",
-      "checkedAt": "2026-12-07T08:41:38.115Z",
+      "checkedAt": "2026-12-08T11:03:46.672Z",
+      "status": "active"
+    },
+    {
+      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02723435",
+      "company": "Lowe's",
+      "logo": "/brands/lowes.png",
+      "title": "Analyst_Category Management_Item Setup",
+      "category": "Retail Analyst",
+      "description": "Responsibilities </b></p><p><b>1.Category & Business Insights</b></p><ul><li>Support Merchants in evaluating opportunities to drive incremental revenue and margin improvement.</li><li>Develop presentations and analytical insights for merchants and vendors to support strategic planning, vendor negotiations, and execution of merchandising initiatives.</li><li>Provide actionable insights on category performance, vendor economics, promotional effectiveness, and assortment productivity.</li><li>Deliver weekly reporting to the Merchant team, including sales, margin, and inventory productivity across category hierarchies.</li></ul><br /><p><b>2.Vendor and cross functional stakeholder…",
+      "experience": "2 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-08",
+      "deadline": null,
+      "location": "Bengaluru, India",
+      "url": "https://talent.lowes.com/in/en/job/JR-02723435/Analyst-Category-Management-Item-Setup",
+      "source": "Phenom",
+      "collectedAt": "2026-12-08T11:03:46.672Z",
+      "checkedAt": "2026-12-08T11:03:46.672Z",
+      "status": "active"
+    },
+    {
+      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02703400",
+      "company": "Lowe's",
+      "logo": "/brands/lowes.png",
+      "title": "Senior Analyst, Pricing Analytics",
+      "category": "Retail Analyst",
+      "description": "Responsibilities</u></b></p><p><b><u>Core Responsibilities</u></b></p><ul><li>Translate pricing strategy and business objectives into analytics requirements. </li><li>Develop and implement processes for collecting, exploring, structuring, enhancing, and cleaning large datasets from both internal and external sources.</li><li>Conduct data validation, detect outliers, and perform root cause analysis to prepare data for statistical and machine learning models.</li><li>Research, design, and implement relevant statistical and machine learning models to solve specific business problems.</li><li>Ensure the accuracy of data science and machine learning model results and build trust in their…",
+      "experience": "3–6 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-07",
+      "deadline": null,
+      "location": "Bengaluru, India",
+      "url": "https://talent.lowes.com/in/en/job/JR-02703400/Senior-Analyst-Pricing-Analytics",
+      "source": "Phenom",
+      "collectedAt": "2026-11-14T06:48:01.316Z",
+      "checkedAt": "2026-12-08T11:03:46.672Z",
       "status": "active"
     },
     {
@@ -208,7 +248,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02671852/Analyst-BA-Pro-and-Services-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-31T06:00:21.737Z",
-      "checkedAt": "2026-12-07T08:41:38.115Z",
+      "checkedAt": "2026-12-08T11:03:46.672Z",
       "status": "active"
     },
     {
@@ -228,7 +268,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165078926-senior-data-operations-analyst",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-04T01:16:49.059Z",
-      "checkedAt": "2026-12-07T08:41:38.115Z",
+      "checkedAt": "2026-12-08T11:03:46.672Z",
       "status": "active"
     },
     {
@@ -248,7 +288,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164787269-principal-data-operations-analyst-iv",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-02T21:47:38.787Z",
-      "checkedAt": "2026-12-07T08:41:38.115Z",
+      "checkedAt": "2026-12-08T11:03:46.672Z",
       "status": "active"
     },
     {
@@ -268,7 +308,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02661342/IND-Demand-Planner",
       "source": "Phenom",
       "collectedAt": "2026-10-12T20:05:45.545Z",
-      "checkedAt": "2026-12-07T08:41:38.115Z",
+      "checkedAt": "2026-12-08T11:03:46.672Z",
       "status": "active"
     },
     {
@@ -288,7 +328,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163640029-principal-data-operations-analyst-experience-with-python-",
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-26T08:40:26.391Z",
-      "checkedAt": "2026-12-07T08:41:38.115Z",
+      "checkedAt": "2026-12-08T11:03:46.672Z",
       "status": "active"
     },
     {
@@ -308,7 +348,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163148569-sales-commission-data-governance-analyst",
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-23T07:56:24.935Z",
-      "checkedAt": "2026-12-07T08:41:38.115Z",
+      "checkedAt": "2026-12-08T11:03:46.672Z",
       "status": "active"
     },
     {
@@ -328,7 +368,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000162481749-ai-analyst-bi",
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-20T07:33:22.575Z",
-      "checkedAt": "2026-12-07T08:41:38.115Z",
+      "checkedAt": "2026-12-08T11:03:46.672Z",
       "status": "active"
     },
     {
@@ -348,7 +388,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02641482/IND-Analyst-Supply-Chain",
       "source": "Phenom",
       "collectedAt": "2026-11-19T07:41:50.767Z",
-      "checkedAt": "2026-12-07T08:41:38.115Z",
+      "checkedAt": "2026-12-08T11:03:46.672Z",
       "status": "active"
     },
     {
@@ -368,67 +408,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02614343/IND-Analyst-Cost-Insights-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-12T20:05:45.545Z",
-      "checkedAt": "2026-12-07T08:41:38.115Z",
-      "status": "active"
-    },
-    {
-      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02703400",
-      "company": "Lowe's",
-      "logo": "/brands/lowes.png",
-      "title": "Senior Analyst, Pricing Analytics",
-      "category": "Retail Analyst",
-      "description": "Responsibilities</u></b></p><p><b><u>Core Responsibilities</u></b></p><ul><li>Translate pricing strategy and business objectives into analytics requirements. </li><li>Develop and implement processes for collecting, exploring, structuring, enhancing, and cleaning large datasets from both internal and external sources.</li><li>Conduct data validation, detect outliers, and perform root cause analysis to prepare data for statistical and machine learning models.</li><li>Research, design, and implement relevant statistical and machine learning models to solve specific business problems.</li><li>Ensure the accuracy of data science and machine learning model results and build trust in their…",
-      "experience": "3–6 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-13",
-      "deadline": null,
-      "location": "Bengaluru, India",
-      "url": "https://talent.lowes.com/in/en/job/JR-02703400/Senior-Analyst-Pricing-Analytics",
-      "source": "Phenom",
-      "collectedAt": "2026-11-14T06:48:01.316Z",
-      "checkedAt": "2026-12-07T08:41:38.115Z",
-      "status": "active"
-    },
-    {
-      "id": "smartrecruiters:NielsenIQ:744000160161649",
-      "company": "NielsenIQ",
-      "logo": "/brands/nielseniq.png",
-      "title": "Senior Data Operations Analyst, NIQ One Platform",
-      "category": "Retail Data Analyst",
-      "description": "Responsibilities\nPlatform Setup & Rollout Execution\nSupport initial setup and configuration activities in eClipse/NRSP as part of One Platform onboarding of clients across countries. Using the available automation tools and load functionalities\nExecutes the output checks on both data correctness as well as the client specifications. Using automated comparison tools\nSupports the RCA in case of issues identified during the output checks\nExecutes corrections needed in eClipse/NRSP when needed as an outcome of the RCA on identified issues\nBAU Operations & Monitoring\nPerform day‑to‑day operational monitoring of One Platform processes in BAU.\nIdentify, analyse, and support resolution of…",
-      "experience": "2–3 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-06T10:12:48.300Z",
-      "deadline": null,
-      "location": "Gurgaon, , India",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000160161649-senior-data-operations-analyst-niq-one-platform",
-      "source": "SmartRecruiters",
-      "collectedAt": "2026-11-07T06:18:11.278Z",
-      "checkedAt": "2026-12-07T08:41:38.115Z",
-      "status": "active"
-    },
-    {
-      "id": "smartrecruiters:NielsenIQ:744000160161419",
-      "company": "NielsenIQ",
-      "logo": "/brands/nielseniq.png",
-      "title": "Principal Data Operations Analyst, NIQ One Platform",
-      "category": "Retail Data Analyst",
-      "description": "The One Platform Principal Operations analyst Data Output plays a key execution role in the rollout, setup, and validation client output in our One Platform ecosystem, with a strong focus on eClipse/NRSP and its integration with upstream and downstream platforms for the set up and BAU maintenance (e.g., OGRDS, Delivery Management, On Demand, Sirval, Madras and T&D DWH). On the validation part focus will be on data correctness and client specification correctness across all dimensions\nThis role is designed for an execution analyst who ensures that client set up in One Platform is executed properly and according to the country rollout schedule, validates the client output vs. Legacy and vs.…",
-      "experience": "4–6 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-06T10:11:45.656Z",
-      "deadline": null,
-      "location": "Gurgoan, , India",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000160161419-principal-data-operations-analyst-niq-one-platform",
-      "source": "SmartRecruiters",
-      "collectedAt": "2026-11-07T06:18:11.278Z",
-      "checkedAt": "2026-12-07T08:41:38.115Z",
+      "checkedAt": "2026-12-08T11:03:46.672Z",
       "status": "active"
     },
     {
@@ -1129,6 +1109,46 @@
       "source": "Phenom",
       "collectedAt": "2026-11-03T07:02:13.718Z",
       "checkedAt": "2026-11-29T07:46:02.771Z",
+      "status": "expired"
+    },
+    {
+      "id": "smartrecruiters:NielsenIQ:744000160161649",
+      "company": "NielsenIQ",
+      "logo": "/brands/nielseniq.png",
+      "title": "Senior Data Operations Analyst, NIQ One Platform",
+      "category": "Retail Data Analyst",
+      "description": "Responsibilities\nPlatform Setup & Rollout Execution\nSupport initial setup and configuration activities in eClipse/NRSP as part of One Platform onboarding of clients across countries. Using the available automation tools and load functionalities\nExecutes the output checks on both data correctness as well as the client specifications. Using automated comparison tools\nSupports the RCA in case of issues identified during the output checks\nExecutes corrections needed in eClipse/NRSP when needed as an outcome of the RCA on identified issues\nBAU Operations & Monitoring\nPerform day‑to‑day operational monitoring of One Platform processes in BAU.\nIdentify, analyse, and support resolution of…",
+      "experience": "2–3 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-11-06T10:12:48.300Z",
+      "deadline": null,
+      "location": "Gurgaon, , India",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000160161649-senior-data-operations-analyst-niq-one-platform",
+      "source": "SmartRecruiters",
+      "collectedAt": "2026-11-07T06:18:11.278Z",
+      "checkedAt": "2026-12-07T08:41:38.115Z",
+      "status": "expired"
+    },
+    {
+      "id": "smartrecruiters:NielsenIQ:744000160161419",
+      "company": "NielsenIQ",
+      "logo": "/brands/nielseniq.png",
+      "title": "Principal Data Operations Analyst, NIQ One Platform",
+      "category": "Retail Data Analyst",
+      "description": "The One Platform Principal Operations analyst Data Output plays a key execution role in the rollout, setup, and validation client output in our One Platform ecosystem, with a strong focus on eClipse/NRSP and its integration with upstream and downstream platforms for the set up and BAU maintenance (e.g., OGRDS, Delivery Management, On Demand, Sirval, Madras and T&D DWH). On the validation part focus will be on data correctness and client specification correctness across all dimensions\nThis role is designed for an execution analyst who ensures that client set up in One Platform is executed properly and according to the country rollout schedule, validates the client output vs. Legacy and vs.…",
+      "experience": "4–6 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-11-06T10:11:45.656Z",
+      "deadline": null,
+      "location": "Gurgoan, , India",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000160161419-principal-data-operations-analyst-niq-one-platform",
+      "source": "SmartRecruiters",
+      "collectedAt": "2026-11-07T06:18:11.278Z",
+      "checkedAt": "2026-12-07T08:41:38.115Z",
       "status": "expired"
     },
     {
