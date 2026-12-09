@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-08T11:03:46.672Z",
+  "generatedAt": "2026-12-09T11:46:36.148Z",
   "sources": [
     {
       "company": "Target",
       "platform": "Workday",
       "url": "https://target.wd5.myworkdayjobs.com/targetcareers",
-      "ok": false,
-      "jobs": 0
+      "ok": true,
+      "jobs": 3
     },
     {
       "company": "Lowe's",
       "platform": "Phenom",
       "url": "https://talent.lowes.com/in/en",
       "ok": true,
-      "jobs": 7
+      "jobs": 8
     },
     {
       "company": "TJX",
@@ -26,7 +26,7 @@
       "company": "Dollar Tree",
       "platform": "Workday",
       "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
@@ -69,7 +69,7 @@
       "platform": "SmartRecruiters",
       "url": "https://careers.smartrecruiters.com/NielsenIQ",
       "ok": true,
-      "jobs": 5
+      "jobs": 3
     },
     {
       "company": "dunnhumby",
@@ -82,7 +82,7 @@
       "company": "P&G",
       "platform": "Workday",
       "url": "https://pg.wd5.myworkdayjobs.com/1000",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
@@ -138,7 +138,7 @@
       "company": "C.H. Robinson",
       "platform": "Workday",
       "url": "https://chrobinson.wd5.myworkdayjobs.com/CHRobinson",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
@@ -172,6 +172,26 @@
   ],
   "jobs": [
     {
+      "id": "workday:https://target.wd5.myworkdayjobs.com/targetcareers:R0000431066",
+      "company": "Target",
+      "logo": "/brands/target.svg",
+      "title": "Data Analyst",
+      "category": "Retail Data Analyst",
+      "description": "About the Role Join the Data Analytics (DA) team at TII across domains such as Marketing and Digital, Merchandising, Supply Chain and Logistics, Store Operations, Finance and more. Here you'll collaborate with business leaders to turn data into insights that drive strategic decisions. You’ll be part of a fast-moving, high-impact environment focused on leveraging business intelligence and advanced analytics to solve real-world problems. This role combines technical expertise with business understanding to uncover and communicate actionable insights using cutting-edge statistical and analytical techniques. Behind one of the world’s best loved brands is a uniquely capable and brilliant team of…",
+      "experience": "2–6 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-09",
+      "deadline": "2026-12-10",
+      "location": "Bangalore, India",
+      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Data-Analyst_R0000431066",
+      "source": "Workday",
+      "collectedAt": "2026-10-16T04:45:50.889Z",
+      "checkedAt": "2026-12-09T11:46:36.148Z",
+      "status": "active"
+    },
+    {
       "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02651153",
       "company": "Lowe's",
       "logo": "/brands/lowes.png",
@@ -182,13 +202,13 @@
       "forFreshers": "no",
       "employmentType": "Full-time",
       "salary": null,
-      "postedAt": "2026-12-08",
+      "postedAt": "2026-12-09",
       "deadline": null,
       "location": "Bengaluru, India",
       "url": "https://talent.lowes.com/in/en/job/JR-02651153/Analyst-Supply-Chain",
       "source": "Phenom",
       "collectedAt": "2026-10-30T06:06:39.215Z",
-      "checkedAt": "2026-12-08T11:03:46.672Z",
+      "checkedAt": "2026-12-09T11:46:36.148Z",
       "status": "active"
     },
     {
@@ -208,7 +228,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723435/Analyst-Category-Management-Item-Setup",
       "source": "Phenom",
       "collectedAt": "2026-12-08T11:03:46.672Z",
-      "checkedAt": "2026-12-08T11:03:46.672Z",
+      "checkedAt": "2026-12-09T11:46:36.148Z",
       "status": "active"
     },
     {
@@ -228,7 +248,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02703400/Senior-Analyst-Pricing-Analytics",
       "source": "Phenom",
       "collectedAt": "2026-11-14T06:48:01.316Z",
-      "checkedAt": "2026-12-08T11:03:46.672Z",
+      "checkedAt": "2026-12-09T11:46:36.148Z",
       "status": "active"
     },
     {
@@ -248,47 +268,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02671852/Analyst-BA-Pro-and-Services-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-31T06:00:21.737Z",
-      "checkedAt": "2026-12-08T11:03:46.672Z",
-      "status": "active"
-    },
-    {
-      "id": "smartrecruiters:NielsenIQ:744000165078926",
-      "company": "NielsenIQ",
-      "logo": "/brands/nielseniq.png",
-      "title": "Senior Data Operations Analyst",
-      "category": "Retail Data Analyst",
-      "description": "Job Description\nActs as point-of contact between Operations and internal client services / clients to manage E2E operational queries and support to clients. Act as secondary point of contact in the absence of team lead in managing E2E operational queries and deliverables. Delivers databases and outputs based on client specifications on time and at expected quality as well as engaging with stakeholders\nAccountable for managing e2e NIQ’s Statistical Operations processes with a goal of delivering high quality and on-time data to clients according to SLAs for assigned\ncountries. This would also include extensive data analysis using statistical/mathematical techniques.\nSupport addressing client…",
-      "experience": "2 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-12-03T15:53:55.330Z",
-      "deadline": null,
-      "location": "Vadodara, GJ, India",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165078926-senior-data-operations-analyst",
-      "source": "SmartRecruiters",
-      "collectedAt": "2026-12-04T01:16:49.059Z",
-      "checkedAt": "2026-12-08T11:03:46.672Z",
-      "status": "active"
-    },
-    {
-      "id": "smartrecruiters:NielsenIQ:744000164787269",
-      "company": "NielsenIQ",
-      "logo": "/brands/nielseniq.png",
-      "title": "Principal Data Operations Analyst - IV",
-      "category": "Retail Data Analyst",
-      "description": "ABOUT THIS JOB \nPlanning, Controlling, Technical process support and Coordination for the BAU Support, Global & Local initiatives implementation, E2E production & delivery process by liaising with multiple stakeholders and ensuring SLAs are met. (Input Validation)\nRESPONSIBILITIES\nManage E2E coordination within Operations teams to ensure BAU / Project deliverables are delivered as per the agreed SLA\nLiaising with Transformation, BAU, PMO & all other required functions to achieve Standardization, Harmonization KPIs for the county/region\nRun the daily team meeting, weekly BAU support meeting, Monthly report out to stakeholders with the progress\nSupport BAU in DOT calls and maintaining…",
-      "experience": "2–4 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-12-02T12:45:27.870Z",
-      "deadline": null,
-      "location": "Vadodara, GJ, India",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164787269-principal-data-operations-analyst-iv",
-      "source": "SmartRecruiters",
-      "collectedAt": "2026-12-02T21:47:38.787Z",
-      "checkedAt": "2026-12-08T11:03:46.672Z",
+      "checkedAt": "2026-12-09T11:46:36.148Z",
       "status": "active"
     },
     {
@@ -308,7 +288,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02661342/IND-Demand-Planner",
       "source": "Phenom",
       "collectedAt": "2026-10-12T20:05:45.545Z",
-      "checkedAt": "2026-12-08T11:03:46.672Z",
+      "checkedAt": "2026-12-09T11:46:36.148Z",
       "status": "active"
     },
     {
@@ -328,7 +308,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163640029-principal-data-operations-analyst-experience-with-python-",
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-26T08:40:26.391Z",
-      "checkedAt": "2026-12-08T11:03:46.672Z",
+      "checkedAt": "2026-12-09T11:46:36.148Z",
       "status": "active"
     },
     {
@@ -348,7 +328,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163148569-sales-commission-data-governance-analyst",
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-23T07:56:24.935Z",
-      "checkedAt": "2026-12-08T11:03:46.672Z",
+      "checkedAt": "2026-12-09T11:46:36.148Z",
       "status": "active"
     },
     {
@@ -368,7 +348,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000162481749-ai-analyst-bi",
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-20T07:33:22.575Z",
-      "checkedAt": "2026-12-08T11:03:46.672Z",
+      "checkedAt": "2026-12-09T11:46:36.148Z",
       "status": "active"
     },
     {
@@ -388,7 +368,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02641482/IND-Analyst-Supply-Chain",
       "source": "Phenom",
       "collectedAt": "2026-11-19T07:41:50.767Z",
-      "checkedAt": "2026-12-08T11:03:46.672Z",
+      "checkedAt": "2026-12-09T11:46:36.148Z",
       "status": "active"
     },
     {
@@ -408,7 +388,47 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02614343/IND-Analyst-Cost-Insights-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-12T20:05:45.545Z",
-      "checkedAt": "2026-12-08T11:03:46.672Z",
+      "checkedAt": "2026-12-09T11:46:36.148Z",
+      "status": "active"
+    },
+    {
+      "id": "workday:https://target.wd5.myworkdayjobs.com/targetcareers:R0000476917",
+      "company": "Target",
+      "logo": "/brands/target.svg",
+      "title": "Sr Analyst Performance & Insights",
+      "category": "Retail Data Analyst",
+      "description": "About the Job The Performance & Insights team enables advertisers to measure, understand, and optimize the business impact of their media investments through advanced analytics, measurement strategy, experimentation, visualization, data-driven storytelling, and emerging AI-enabled analytical capabilities. As a Senior Analyst, Performance & Insights, you will lead scaled and custom analytics initiatives that improve advertiser outcomes and advance Roundel's analytical capabilities. You will translate complex business questions into structured analytical approaches, apply advanced statistical and measurement techniques, and develop actionable recommendations that support better media and…",
+      "experience": "5+ years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-10-16",
+      "deadline": null,
+      "location": "Bangalore, India",
+      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Sr-Analyst-Performance---Insights_R0000476917",
+      "source": "Workday",
+      "collectedAt": "2026-10-17T04:44:16.575Z",
+      "checkedAt": "2026-12-09T11:46:36.148Z",
+      "status": "active"
+    },
+    {
+      "id": "workday:https://target.wd5.myworkdayjobs.com/targetcareers:R0000448598",
+      "company": "Target",
+      "logo": "/brands/target.svg",
+      "title": "Associate Planner",
+      "category": "Retail Analyst",
+      "description": "Role Overview The Associate Planner – Partner Incentive Strategy & Governance supports the planning, tracking, and governance of partner incentive programs across Target Plus. This role works closely with Marketplace Planning, Partner Management, Finance, and other cross-functional teams to manage incentive scorecards, track goal performance, support calculation accuracy, document governance routines, and provide transparency into incentive performance and business impact. Key Responsibilities 1. Incentive Planning & Performance Tracking Own development and maintenance of partner incentive scorecards and performance views. Track performance against incentive goals and highlight risks,…",
+      "experience": "3–5 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-08-11",
+      "deadline": null,
+      "location": "Bangalore, India",
+      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Associate-Planner_R0000448598-1",
+      "source": "Workday",
+      "collectedAt": "2026-10-12T20:54:24.791Z",
+      "checkedAt": "2026-12-09T11:46:36.148Z",
       "status": "active"
     },
     {
@@ -428,26 +448,6 @@
       "url": "https://diageo.wd3.myworkdayjobs.com/Diageo_Careers/job/Bangalore-India/Executive---Replenishment-Planner_JR1127760",
       "source": "Workday",
       "collectedAt": "2026-10-12T20:54:24.791Z",
-      "checkedAt": "2026-11-15T06:53:12.878Z",
-      "status": "unverified"
-    },
-    {
-      "id": "workday:https://target.wd5.myworkdayjobs.com/targetcareers:R0000431066",
-      "company": "Target",
-      "logo": "/brands/target.svg",
-      "title": "Data Analyst",
-      "category": "Retail Data Analyst",
-      "description": "About the Role Join the Data Analytics (DA) team at TII across domains such as Marketing and Digital, Merchandising, Supply Chain and Logistics, Store Operations, Finance and more. Here you'll collaborate with business leaders to turn data into insights that drive strategic decisions. You’ll be part of a fast-moving, high-impact environment focused on leveraging business intelligence and advanced analytics to solve real-world problems. This role combines technical expertise with business understanding to uncover and communicate actionable insights using cutting-edge statistical and analytical techniques. Behind one of the world’s best loved brands is a uniquely capable and brilliant team of…",
-      "experience": "2–6 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-12",
-      "deadline": null,
-      "location": "Bangalore, India",
-      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Data-Analyst_R0000431066",
-      "source": "Workday",
-      "collectedAt": "2026-10-16T04:45:50.889Z",
       "checkedAt": "2026-11-15T06:53:12.878Z",
       "status": "unverified"
     },
@@ -632,26 +632,6 @@
       "status": "unverified"
     },
     {
-      "id": "workday:https://target.wd5.myworkdayjobs.com/targetcareers:R0000476917",
-      "company": "Target",
-      "logo": "/brands/target.svg",
-      "title": "Sr Analyst Performance & Insights",
-      "category": "Retail Data Analyst",
-      "description": "About the Job The Performance & Insights team enables advertisers to measure, understand, and optimize the business impact of their media investments through advanced analytics, measurement strategy, experimentation, visualization, data-driven storytelling, and emerging AI-enabled analytical capabilities. As a Senior Analyst, Performance & Insights, you will lead scaled and custom analytics initiatives that improve advertiser outcomes and advance Roundel's analytical capabilities. You will translate complex business questions into structured analytical approaches, apply advanced statistical and measurement techniques, and develop actionable recommendations that support better media and…",
-      "experience": "5+ years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-10-16",
-      "deadline": null,
-      "location": "Bangalore, India",
-      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Sr-Analyst-Performance---Insights_R0000476917",
-      "source": "Workday",
-      "collectedAt": "2026-10-17T04:44:16.575Z",
-      "checkedAt": "2026-11-15T06:53:12.878Z",
-      "status": "unverified"
-    },
-    {
       "id": "workday:https://accenture.wd103.myworkdayjobs.com/AccentureCareers:AIOC-S01670724",
       "company": "Accenture",
       "logo": "/brands/accenture.png",
@@ -788,26 +768,6 @@
       "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Procurement-Practice-Senior-Analyst_AIOC-S01663129-1",
       "source": "Workday",
       "collectedAt": "2026-10-25T05:00:05.763Z",
-      "checkedAt": "2026-11-15T06:53:12.878Z",
-      "status": "unverified"
-    },
-    {
-      "id": "workday:https://target.wd5.myworkdayjobs.com/targetcareers:R0000448598",
-      "company": "Target",
-      "logo": "/brands/target.svg",
-      "title": "Associate Planner",
-      "category": "Retail Analyst",
-      "description": "Role Overview The Associate Planner – Partner Incentive Strategy & Governance supports the planning, tracking, and governance of partner incentive programs across Target Plus. This role works closely with Marketplace Planning, Partner Management, Finance, and other cross-functional teams to manage incentive scorecards, track goal performance, support calculation accuracy, document governance routines, and provide transparency into incentive performance and business impact. Key Responsibilities 1. Incentive Planning & Performance Tracking Own development and maintenance of partner incentive scorecards and performance views. Track performance against incentive goals and highlight risks,…",
-      "experience": "3–5 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-08-11",
-      "deadline": null,
-      "location": "Bangalore, India",
-      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Associate-Planner_R0000448598-1",
-      "source": "Workday",
-      "collectedAt": "2026-10-12T20:54:24.791Z",
       "checkedAt": "2026-11-15T06:53:12.878Z",
       "status": "unverified"
     },
@@ -972,6 +932,26 @@
       "status": "expired"
     },
     {
+      "id": "smartrecruiters:NielsenIQ:744000165078926",
+      "company": "NielsenIQ",
+      "logo": "/brands/nielseniq.png",
+      "title": "Senior Data Operations Analyst",
+      "category": "Retail Data Analyst",
+      "description": "Job Description\nActs as point-of contact between Operations and internal client services / clients to manage E2E operational queries and support to clients. Act as secondary point of contact in the absence of team lead in managing E2E operational queries and deliverables. Delivers databases and outputs based on client specifications on time and at expected quality as well as engaging with stakeholders\nAccountable for managing e2e NIQ’s Statistical Operations processes with a goal of delivering high quality and on-time data to clients according to SLAs for assigned\ncountries. This would also include extensive data analysis using statistical/mathematical techniques.\nSupport addressing client…",
+      "experience": "2 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-03T15:53:55.330Z",
+      "deadline": null,
+      "location": "Vadodara, GJ, India",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165078926-senior-data-operations-analyst",
+      "source": "SmartRecruiters",
+      "collectedAt": "2026-12-04T01:16:49.059Z",
+      "checkedAt": "2026-12-08T11:03:46.672Z",
+      "status": "expired"
+    },
+    {
       "id": "smartrecruiters:NielsenIQ:744000165041200",
       "company": "NielsenIQ",
       "logo": "/brands/nielseniq.png",
@@ -989,6 +969,26 @@
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-04T01:16:49.059Z",
       "checkedAt": "2026-12-04T01:16:49.059Z",
+      "status": "expired"
+    },
+    {
+      "id": "smartrecruiters:NielsenIQ:744000164787269",
+      "company": "NielsenIQ",
+      "logo": "/brands/nielseniq.png",
+      "title": "Principal Data Operations Analyst - IV",
+      "category": "Retail Data Analyst",
+      "description": "ABOUT THIS JOB \nPlanning, Controlling, Technical process support and Coordination for the BAU Support, Global & Local initiatives implementation, E2E production & delivery process by liaising with multiple stakeholders and ensuring SLAs are met. (Input Validation)\nRESPONSIBILITIES\nManage E2E coordination within Operations teams to ensure BAU / Project deliverables are delivered as per the agreed SLA\nLiaising with Transformation, BAU, PMO & all other required functions to achieve Standardization, Harmonization KPIs for the county/region\nRun the daily team meeting, weekly BAU support meeting, Monthly report out to stakeholders with the progress\nSupport BAU in DOT calls and maintaining…",
+      "experience": "2–4 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-02T12:45:27.870Z",
+      "deadline": null,
+      "location": "Vadodara, GJ, India",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164787269-principal-data-operations-analyst-iv",
+      "source": "SmartRecruiters",
+      "collectedAt": "2026-12-02T21:47:38.787Z",
+      "checkedAt": "2026-12-08T11:03:46.672Z",
       "status": "expired"
     },
     {
@@ -1049,26 +1049,6 @@
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-26T08:40:26.391Z",
       "checkedAt": "2026-11-26T08:40:26.391Z",
-      "status": "expired"
-    },
-    {
-      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02706728",
-      "company": "Lowe's",
-      "logo": "/brands/lowes.png",
-      "title": "Analyst Merchandising Reporting",
-      "category": "Retail Analyst",
-      "description": "responsibilities include, drafting and circulating the pre-execution communication to the execution teams, supervising the execution of strategy remotely and providing near real time support, tracking and placings orders for missing NRI and sending reports of execution and gaps if any with recommendations to the management.</p><p> </p><p>The team also provides support with respect to Steel for New Stores, forecasting the right amount of steel, placing order and raising relevant POs, tracking against the delivery time, managing change requests in terms of quantity or pricing, identifying missing and damaged NRI and re-ordering are some of the tasks owned by the team. </p><p> </p><p><b>Job…",
-      "experience": "2–4 Years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-25",
-      "deadline": null,
-      "location": "Bengaluru, India",
-      "url": "https://talent.lowes.com/in/en/job/JR-02706728/Analyst-Merchandising-Reporting",
-      "source": "Phenom",
-      "collectedAt": "2026-11-25T08:55:25.892Z",
-      "checkedAt": "2026-11-25T08:55:25.892Z",
       "status": "expired"
     },
     {
@@ -1149,26 +1129,6 @@
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-07T06:18:11.278Z",
       "checkedAt": "2026-12-07T08:41:38.115Z",
-      "status": "expired"
-    },
-    {
-      "id": "smartrecruiters:NielsenIQ:744000155707709",
-      "company": "NielsenIQ",
-      "logo": "/brands/nielseniq.png",
-      "title": "Analytics and Activation Sales Specialist",
-      "category": "Retail Data Analyst",
-      "description": "Responsibilities\n1) Solution Ownership and Commercial Growth\nAccountable for A&A portfolio including Route to Market, RTM (Distribution Optimization, Market Prioritization, Precision Areas/Grids, Store Clustering etc.) and Revenue Growth Management, RGM (including Line and price optimizer, Bases Price Advisor, Pricing Conjoint and Custom PnP)\nWork closely with India SAI sales team and EEMEA practice area experts to define outreach for the above:\nIdentify the solutions with the highest revenue opportunity\nEnsure India needs are met in product development & marketing roadmap\nProvide India team the visibility to product plans and timelines\nProviding necessary training to the commercial team to…",
-      "experience": "10–12 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-10-15T09:18:32.299Z",
-      "deadline": null,
-      "location": "Mumbai, MH, India",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000155707709-analytics-and-activation-sales-specialist",
-      "source": "SmartRecruiters",
-      "collectedAt": "2026-10-16T04:45:50.889Z",
-      "checkedAt": "2026-11-25T08:55:25.892Z",
       "status": "expired"
     }
   ]
