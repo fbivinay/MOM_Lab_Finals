@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-09T11:46:36.148Z",
+  "generatedAt": "2026-12-10T14:40:04.766Z",
   "sources": [
     {
       "company": "Target",
       "platform": "Workday",
       "url": "https://target.wd5.myworkdayjobs.com/targetcareers",
-      "ok": true,
-      "jobs": 3
+      "ok": false,
+      "jobs": 0
     },
     {
       "company": "Lowe's",
       "platform": "Phenom",
       "url": "https://talent.lowes.com/in/en",
       "ok": true,
-      "jobs": 8
+      "jobs": 7
     },
     {
       "company": "TJX",
@@ -26,7 +26,7 @@
       "company": "Dollar Tree",
       "platform": "Workday",
       "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
@@ -82,7 +82,7 @@
       "company": "P&G",
       "platform": "Workday",
       "url": "https://pg.wd5.myworkdayjobs.com/1000",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
@@ -138,7 +138,7 @@
       "company": "C.H. Robinson",
       "platform": "Workday",
       "url": "https://chrobinson.wd5.myworkdayjobs.com/CHRobinson",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
@@ -172,6 +172,46 @@
   ],
   "jobs": [
     {
+      "id": "smartrecruiters:NielsenIQ:744000166249649",
+      "company": "NielsenIQ",
+      "logo": "/brands/nielseniq.png",
+      "title": "Principal Data Operations Analyst (Python and cloud Experience)",
+      "category": "Retail Data Analyst",
+      "description": "Job Title: eData Governance\nReports to: Regional EDD ---> Regional Input Ops\nBusiness Unit: Data Operations\nLocation: In Country/Region - Initial | Hybrid - Future\nVision of the Role\nBackend, Ops Bridge, Technical\nHigh Level Tasks\nSecuring BAU\nData Analysis and Testing\nMSDs\nData Assessments\nDQI Execution\nBridge Ops and Suppliers\nJob Purpose\nThis role covers the activities post inputs are received from the source - retailers/vendors. Primary focus is to be the bridge between the Supplier Engagement team and other Ops pillars. System change surveys, BAU query resolution, MSD tickets tracking and closure, KPIs reporting, productivity initiatives, RCAs are the key areas of work for this…",
+      "experience": "3+ years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-09T15:02:01.652Z",
+      "deadline": null,
+      "location": "Gurgaon, HR, India",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166249649-principal-data-operations-analyst-python-and-cloud-experience-",
+      "source": "SmartRecruiters",
+      "collectedAt": "2026-12-10T14:40:04.766Z",
+      "checkedAt": "2026-12-10T14:40:04.766Z",
+      "status": "active"
+    },
+    {
+      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02651153",
+      "company": "Lowe's",
+      "logo": "/brands/lowes.png",
+      "title": "Analyst Supply Chain",
+      "category": "Supply Chain Analyst",
+      "description": "Responsibilities:</b> </p><p><b>Core Responsibilities:</b> </p><ul><li>Assist in the report creation and analysis to assess how both short and long-term volume forecasts may impact Inbound, Outbound, Storage and product flow capacities for one node </li></ul><ul><li>Support the integration of volume flows into the weekly/monthly/yearly capacity and network forecasting processes </li></ul><ul><li>Assist the Inventory Planning team with combining and comparing proposed product flow plans to the established flow plans and their relation to capacity </li></ul><ul><li>Perform root cause analysis of current sales and product velocity shifts to determine how they may impact upcoming storage…",
+      "experience": "2+ years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-09",
+      "deadline": null,
+      "location": "Bengaluru, India",
+      "url": "https://talent.lowes.com/in/en/job/JR-02651153/Analyst-Supply-Chain",
+      "source": "Phenom",
+      "collectedAt": "2026-10-30T06:06:39.215Z",
+      "checkedAt": "2026-12-10T14:40:04.766Z",
+      "status": "active"
+    },
+    {
       "id": "workday:https://target.wd5.myworkdayjobs.com/targetcareers:R0000431066",
       "company": "Target",
       "logo": "/brands/target.svg",
@@ -192,26 +232,6 @@
       "status": "active"
     },
     {
-      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02651153",
-      "company": "Lowe's",
-      "logo": "/brands/lowes.png",
-      "title": "Analyst Supply Chain",
-      "category": "Supply Chain Analyst",
-      "description": "Responsibilities:</b> </p><p><b>Core Responsibilities:</b> </p><ul><li>Assist in the report creation and analysis to assess how both short and long-term volume forecasts may impact Inbound, Outbound, Storage and product flow capacities for one node </li></ul><ul><li>Support the integration of volume flows into the weekly/monthly/yearly capacity and network forecasting processes </li></ul><ul><li>Assist the Inventory Planning team with combining and comparing proposed product flow plans to the established flow plans and their relation to capacity </li></ul><ul><li>Perform root cause analysis of current sales and product velocity shifts to determine how they may impact upcoming storage…",
-      "experience": "2+ years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-12-09",
-      "deadline": null,
-      "location": "Bengaluru, India",
-      "url": "https://talent.lowes.com/in/en/job/JR-02651153/Analyst-Supply-Chain",
-      "source": "Phenom",
-      "collectedAt": "2026-10-30T06:06:39.215Z",
-      "checkedAt": "2026-12-09T11:46:36.148Z",
-      "status": "active"
-    },
-    {
       "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02723435",
       "company": "Lowe's",
       "logo": "/brands/lowes.png",
@@ -228,27 +248,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723435/Analyst-Category-Management-Item-Setup",
       "source": "Phenom",
       "collectedAt": "2026-12-08T11:03:46.672Z",
-      "checkedAt": "2026-12-09T11:46:36.148Z",
-      "status": "active"
-    },
-    {
-      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02703400",
-      "company": "Lowe's",
-      "logo": "/brands/lowes.png",
-      "title": "Senior Analyst, Pricing Analytics",
-      "category": "Retail Analyst",
-      "description": "Responsibilities</u></b></p><p><b><u>Core Responsibilities</u></b></p><ul><li>Translate pricing strategy and business objectives into analytics requirements. </li><li>Develop and implement processes for collecting, exploring, structuring, enhancing, and cleaning large datasets from both internal and external sources.</li><li>Conduct data validation, detect outliers, and perform root cause analysis to prepare data for statistical and machine learning models.</li><li>Research, design, and implement relevant statistical and machine learning models to solve specific business problems.</li><li>Ensure the accuracy of data science and machine learning model results and build trust in their…",
-      "experience": "3–6 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-12-07",
-      "deadline": null,
-      "location": "Bengaluru, India",
-      "url": "https://talent.lowes.com/in/en/job/JR-02703400/Senior-Analyst-Pricing-Analytics",
-      "source": "Phenom",
-      "collectedAt": "2026-11-14T06:48:01.316Z",
-      "checkedAt": "2026-12-09T11:46:36.148Z",
+      "checkedAt": "2026-12-10T14:40:04.766Z",
       "status": "active"
     },
     {
@@ -268,7 +268,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02671852/Analyst-BA-Pro-and-Services-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-31T06:00:21.737Z",
-      "checkedAt": "2026-12-09T11:46:36.148Z",
+      "checkedAt": "2026-12-10T14:40:04.766Z",
       "status": "active"
     },
     {
@@ -288,27 +288,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02661342/IND-Demand-Planner",
       "source": "Phenom",
       "collectedAt": "2026-10-12T20:05:45.545Z",
-      "checkedAt": "2026-12-09T11:46:36.148Z",
-      "status": "active"
-    },
-    {
-      "id": "smartrecruiters:NielsenIQ:744000163640029",
-      "company": "NielsenIQ",
-      "logo": "/brands/nielseniq.png",
-      "title": "Principal Data Operations Analyst (Experience with Python)",
-      "category": "Retail Data Analyst",
-      "description": "Job Title: eData Governance\nReports to: Regional EDD ---> Regional Input Ops\nBusiness Unit: Data Operations\nLocation: In Country/Region - Initial | Hybrid - Future\nVision of the Role\nBackend, Ops Bridge, Technical\nHigh Level Tasks\nSecuring BAU\nData Analysis and Testing\nMSDs\nData Assessments\nDQI Execution\nBridge Ops and Suppliers\nJob Purpose\nThis role covers the activities post inputs are received from the source - retailers/vendors. Primary focus is to be the bridge between the Supplier Engagement team and other Ops pillars. System change surveys, BAU query resolution, MSD tickets tracking and closure, KPIs reporting, productivity initiatives, RCAs are the key areas of work for this…",
-      "experience": "3+ years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-25T09:31:19.910Z",
-      "deadline": null,
-      "location": "Gurgaon, HR, India",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163640029-principal-data-operations-analyst-experience-with-python-",
-      "source": "SmartRecruiters",
-      "collectedAt": "2026-11-26T08:40:26.391Z",
-      "checkedAt": "2026-12-09T11:46:36.148Z",
+      "checkedAt": "2026-12-10T14:40:04.766Z",
       "status": "active"
     },
     {
@@ -328,7 +308,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163148569-sales-commission-data-governance-analyst",
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-23T07:56:24.935Z",
-      "checkedAt": "2026-12-09T11:46:36.148Z",
+      "checkedAt": "2026-12-10T14:40:04.766Z",
       "status": "active"
     },
     {
@@ -348,7 +328,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000162481749-ai-analyst-bi",
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-20T07:33:22.575Z",
-      "checkedAt": "2026-12-09T11:46:36.148Z",
+      "checkedAt": "2026-12-10T14:40:04.766Z",
       "status": "active"
     },
     {
@@ -368,7 +348,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02641482/IND-Analyst-Supply-Chain",
       "source": "Phenom",
       "collectedAt": "2026-11-19T07:41:50.767Z",
-      "checkedAt": "2026-12-09T11:46:36.148Z",
+      "checkedAt": "2026-12-10T14:40:04.766Z",
       "status": "active"
     },
     {
@@ -388,7 +368,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02614343/IND-Analyst-Cost-Insights-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-12T20:05:45.545Z",
-      "checkedAt": "2026-12-09T11:46:36.148Z",
+      "checkedAt": "2026-12-10T14:40:04.766Z",
       "status": "active"
     },
     {
@@ -872,6 +852,26 @@
       "status": "expired"
     },
     {
+      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02703400",
+      "company": "Lowe's",
+      "logo": "/brands/lowes.png",
+      "title": "Senior Analyst, Pricing Analytics",
+      "category": "Retail Analyst",
+      "description": "Responsibilities</u></b></p><p><b><u>Core Responsibilities</u></b></p><ul><li>Translate pricing strategy and business objectives into analytics requirements. </li><li>Develop and implement processes for collecting, exploring, structuring, enhancing, and cleaning large datasets from both internal and external sources.</li><li>Conduct data validation, detect outliers, and perform root cause analysis to prepare data for statistical and machine learning models.</li><li>Research, design, and implement relevant statistical and machine learning models to solve specific business problems.</li><li>Ensure the accuracy of data science and machine learning model results and build trust in their…",
+      "experience": "3–6 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-07",
+      "deadline": null,
+      "location": "Bengaluru, India",
+      "url": "https://talent.lowes.com/in/en/job/JR-02703400/Senior-Analyst-Pricing-Analytics",
+      "source": "Phenom",
+      "collectedAt": "2026-11-14T06:48:01.316Z",
+      "checkedAt": "2026-12-09T11:46:36.148Z",
+      "status": "expired"
+    },
+    {
       "id": "smartrecruiters:NielsenIQ:744000165178089",
       "company": "NielsenIQ",
       "logo": "/brands/nielseniq.png",
@@ -1032,23 +1032,23 @@
       "status": "expired"
     },
     {
-      "id": "smartrecruiters:NielsenIQ:744000163736659",
+      "id": "smartrecruiters:NielsenIQ:744000163640029",
       "company": "NielsenIQ",
       "logo": "/brands/nielseniq.png",
-      "title": "Principal Data Operations Analyst",
+      "title": "Principal Data Operations Analyst (Experience with Python)",
       "category": "Retail Data Analyst",
-      "description": "Responsibilities:\nBAU Production (Expert-Level Execution)\nPerform advanced data coding, data matching, and transformation tasks.\nRun thorough quality checks to ensure data accuracy and consistency.\nAudit the applied stakeholder-requested changes to datasets with precision.\nEnsure timely and accurate delivery of data outputs as per SLAs.\nOwnership of Production Workflow\nMaintain and audit team trackers to monitor task completion and quality.\nEnsure all production activities are documented and compliant with process standards.\nIssue Resolution s RCA\nLead investigations into data or delivery issues and conduct Root Cause Analysis (RCA).\nCollaborate with the team to implement corrective and…",
-      "experience": "4+ years",
+      "description": "Job Title: eData Governance\nReports to: Regional EDD ---> Regional Input Ops\nBusiness Unit: Data Operations\nLocation: In Country/Region - Initial | Hybrid - Future\nVision of the Role\nBackend, Ops Bridge, Technical\nHigh Level Tasks\nSecuring BAU\nData Analysis and Testing\nMSDs\nData Assessments\nDQI Execution\nBridge Ops and Suppliers\nJob Purpose\nThis role covers the activities post inputs are received from the source - retailers/vendors. Primary focus is to be the bridge between the Supplier Engagement team and other Ops pillars. System change surveys, BAU query resolution, MSD tickets tracking and closure, KPIs reporting, productivity initiatives, RCAs are the key areas of work for this…",
+      "experience": "3+ years",
       "forFreshers": "no",
       "employmentType": "Full-time",
       "salary": null,
-      "postedAt": "2026-11-25T17:09:40.010Z",
+      "postedAt": "2026-11-25T09:31:19.910Z",
       "deadline": null,
       "location": "Gurgaon, HR, India",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163736659-principal-data-operations-analyst",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163640029-principal-data-operations-analyst-experience-with-python-",
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-26T08:40:26.391Z",
-      "checkedAt": "2026-11-26T08:40:26.391Z",
+      "checkedAt": "2026-12-09T11:46:36.148Z",
       "status": "expired"
     },
     {
