@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-10T14:40:04.766Z",
+  "generatedAt": "2026-12-11T15:29:12.992Z",
   "sources": [
     {
       "company": "Target",
       "platform": "Workday",
       "url": "https://target.wd5.myworkdayjobs.com/targetcareers",
-      "ok": false,
-      "jobs": 0
+      "ok": true,
+      "jobs": 3
     },
     {
       "company": "Lowe's",
       "platform": "Phenom",
       "url": "https://talent.lowes.com/in/en",
       "ok": true,
-      "jobs": 7
+      "jobs": 9
     },
     {
       "company": "TJX",
       "platform": "Workday",
       "url": "https://tjx.wd1.myworkdayjobs.com/TJX_EXTERNAL",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
       "company": "Dollar Tree",
       "platform": "Workday",
       "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
@@ -82,7 +82,7 @@
       "company": "P&G",
       "platform": "Workday",
       "url": "https://pg.wd5.myworkdayjobs.com/1000",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
@@ -124,7 +124,7 @@
       "company": "Kimberly-Clark",
       "platform": "Workday",
       "url": "https://kimberlyclark.wd1.myworkdayjobs.com/GLOBAL",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
@@ -152,14 +152,14 @@
       "company": "Fractal (campus hiring)",
       "platform": "Workday",
       "url": "https://fractal.wd1.myworkdayjobs.com/campuscareersite",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
       "company": "Fractal",
       "platform": "Workday",
       "url": "https://fractal.wd1.myworkdayjobs.com/Careers",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
@@ -171,6 +171,106 @@
     }
   ],
   "jobs": [
+    {
+      "id": "smartrecruiters:NielsenIQ:744000166671434",
+      "company": "NielsenIQ",
+      "logo": "/brands/nielseniq.png",
+      "title": "Sales & Commission Data Governance Analyst",
+      "category": "Retail Data Analyst",
+      "description": "Responsibilities\n1. CRM Opportunity & Deal Validation (Core Accountability)\n• Review and validate all commissionable sales opportunities in CRM to ensure alignment with approved SIP rules and plan mechanics.\n• Validate contract attributes including:\nDeal value and revenue amount\nContract type and duration\nBooking and recognition logic (as defined for SIP)\nEligibility and timing for incentive credit\nEnsure accurate identification and attribution of all participants involved in a deal (e.g., primary seller, overlays, specialists).\n2. SIP Eligibility & Crediting Governance\n• Apply SIP policies consistently to determine whether opportunities meet eligibility requirements for commission credit.\n•…",
+      "experience": "2–4 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-11T14:38:22.479Z",
+      "deadline": null,
+      "location": "Pune, MH, India",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166671434-sales-commission-data-governance-analyst",
+      "source": "SmartRecruiters",
+      "collectedAt": "2026-12-11T15:29:12.992Z",
+      "checkedAt": "2026-12-11T15:29:12.992Z",
+      "status": "active"
+    },
+    {
+      "id": "workday:https://target.wd5.myworkdayjobs.com/targetcareers:R0000431066",
+      "company": "Target",
+      "logo": "/brands/target.svg",
+      "title": "Data Analyst",
+      "category": "Retail Data Analyst",
+      "description": "About the Role Join the Data Analytics (DA) team at TII across domains such as Marketing and Digital, Merchandising, Supply Chain and Logistics, Store Operations, Finance and more. Here you'll collaborate with business leaders to turn data into insights that drive strategic decisions. You’ll be part of a fast-moving, high-impact environment focused on leveraging business intelligence and advanced analytics to solve real-world problems. This role combines technical expertise with business understanding to uncover and communicate actionable insights using cutting-edge statistical and analytical techniques. Behind one of the world’s best loved brands is a uniquely capable and brilliant team of…",
+      "experience": "2–6 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-11",
+      "deadline": "2026-12-14",
+      "location": "Bangalore, India",
+      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Data-Analyst_R0000431066",
+      "source": "Workday",
+      "collectedAt": "2026-10-16T04:45:50.889Z",
+      "checkedAt": "2026-12-11T15:29:12.992Z",
+      "status": "active"
+    },
+    {
+      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02712176",
+      "company": "Lowe's",
+      "logo": "/brands/lowes.png",
+      "title": "IND_Senior_Analyst BA_Digital Category Experience",
+      "category": "Retail Analyst",
+      "description": "Responsibilities</b> </span></p><p style=\"color:!important\"><span style=\"color:#000000\">As a Lead Analyst - BA, your work directly shapes category growth outcomes and enables partners across merchandising, SEO, product, and marketing to make data-driven decisions. Your daily responsibilities include: </span></p><p style=\"color:!important\"><span style=\"color:#000000\"><span></span> </span></p><ul><li><span style=\"color:#000000\"><b>Analytics strategy</b>: Develop and execute the overall analytics strategy for the e-commerce business, aligning it with the business goals and objectives. Define key performance indicators (KPIs) and establish reporting frameworks to track and measure e-commerce…",
+      "experience": "6+ years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-11",
+      "deadline": null,
+      "location": "Bengaluru, India",
+      "url": "https://talent.lowes.com/in/en/job/JR-02712176/IND-Senior-Analyst-BA-Digital-Category-Experience",
+      "source": "Phenom",
+      "collectedAt": "2026-12-11T15:29:12.992Z",
+      "checkedAt": "2026-12-11T15:29:12.992Z",
+      "status": "active"
+    },
+    {
+      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02723440",
+      "company": "Lowe's",
+      "logo": "/brands/lowes.png",
+      "title": "Senior Analyst_Merchandising_Category Management",
+      "category": "Retail Analyst",
+      "description": "Responsibilities</b></p><br /><p><b>Category & Business Insights</b></p><ul><li>Understanding of assigned divisions/categories and provide insights to support assortment strategy.</li><li>Provide regular reporting and insights to support Merchants on sales growth, margin expansion, inventory productivity, and category optimization.</li><li>Analyze category, vendor, and item performance to identify risks and opportunities and provide actionable insights to merchants</li><li>Prepare presentations and supporting analysis for merchants and vendors to support strategic planning, vendor negotiations, and execution of merchandising initiatives.</li></ul><br /><p><b>Vendor and Cross Functional…",
+      "experience": "4 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-11",
+      "deadline": null,
+      "location": "Bengaluru, India",
+      "url": "https://talent.lowes.com/in/en/job/JR-02723440/Senior-Analyst-Merchandising-Category-Management",
+      "source": "Phenom",
+      "collectedAt": "2026-12-11T15:29:12.992Z",
+      "checkedAt": "2026-12-11T15:29:12.992Z",
+      "status": "active"
+    },
+    {
+      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02703400",
+      "company": "Lowe's",
+      "logo": "/brands/lowes.png",
+      "title": "Senior Analyst, Pricing Analytics",
+      "category": "Retail Analyst",
+      "description": "Responsibilities</u></b></p><p><b><u>Core Responsibilities</u></b></p><ul><li>Translate pricing strategy and business objectives into analytics requirements. </li><li>Develop and implement processes for collecting, exploring, structuring, enhancing, and cleaning large datasets from both internal and external sources.</li><li>Conduct data validation, detect outliers, and perform root cause analysis to prepare data for statistical and machine learning models.</li><li>Research, design, and implement relevant statistical and machine learning models to solve specific business problems.</li><li>Ensure the accuracy of data science and machine learning model results and build trust in their…",
+      "experience": "3–6 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-11",
+      "deadline": null,
+      "location": "Bengaluru, India",
+      "url": "https://talent.lowes.com/in/en/job/JR-02703400/Senior-Analyst-Pricing-Analytics",
+      "source": "Phenom",
+      "collectedAt": "2026-11-14T06:48:01.316Z",
+      "checkedAt": "2026-12-11T15:29:12.992Z",
+      "status": "active"
+    },
     {
       "id": "smartrecruiters:NielsenIQ:744000166249649",
       "company": "NielsenIQ",
@@ -188,7 +288,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166249649-principal-data-operations-analyst-python-and-cloud-experience-",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-10T14:40:04.766Z",
-      "checkedAt": "2026-12-10T14:40:04.766Z",
+      "checkedAt": "2026-12-11T15:29:12.992Z",
       "status": "active"
     },
     {
@@ -208,27 +308,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02651153/Analyst-Supply-Chain",
       "source": "Phenom",
       "collectedAt": "2026-10-30T06:06:39.215Z",
-      "checkedAt": "2026-12-10T14:40:04.766Z",
-      "status": "active"
-    },
-    {
-      "id": "workday:https://target.wd5.myworkdayjobs.com/targetcareers:R0000431066",
-      "company": "Target",
-      "logo": "/brands/target.svg",
-      "title": "Data Analyst",
-      "category": "Retail Data Analyst",
-      "description": "About the Role Join the Data Analytics (DA) team at TII across domains such as Marketing and Digital, Merchandising, Supply Chain and Logistics, Store Operations, Finance and more. Here you'll collaborate with business leaders to turn data into insights that drive strategic decisions. You’ll be part of a fast-moving, high-impact environment focused on leveraging business intelligence and advanced analytics to solve real-world problems. This role combines technical expertise with business understanding to uncover and communicate actionable insights using cutting-edge statistical and analytical techniques. Behind one of the world’s best loved brands is a uniquely capable and brilliant team of…",
-      "experience": "2–6 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-12-09",
-      "deadline": "2026-12-10",
-      "location": "Bangalore, India",
-      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Data-Analyst_R0000431066",
-      "source": "Workday",
-      "collectedAt": "2026-10-16T04:45:50.889Z",
-      "checkedAt": "2026-12-09T11:46:36.148Z",
+      "checkedAt": "2026-12-11T15:29:12.992Z",
       "status": "active"
     },
     {
@@ -248,7 +328,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723435/Analyst-Category-Management-Item-Setup",
       "source": "Phenom",
       "collectedAt": "2026-12-08T11:03:46.672Z",
-      "checkedAt": "2026-12-10T14:40:04.766Z",
+      "checkedAt": "2026-12-11T15:29:12.992Z",
       "status": "active"
     },
     {
@@ -268,47 +348,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02671852/Analyst-BA-Pro-and-Services-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-31T06:00:21.737Z",
-      "checkedAt": "2026-12-10T14:40:04.766Z",
-      "status": "active"
-    },
-    {
-      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02661342",
-      "company": "Lowe's",
-      "logo": "/brands/lowes.png",
-      "title": "IND_Demand Planner",
-      "category": "Demand Forecasting Analyst",
-      "description": "Responsibilities:</b></p><ul><li>Responsible for maintaining the highest degree of forecast at item and stores level based on industry trends and demand patterns.</li><li>Conduct forecast review and analysis to assess demand trends, measure forecast accuracy and recommend data-driven adjustments.</li><li>Collaborate with cross-functional teams to support product lifecycle milestones, ensuring accurate demand planning for new items.</li><li>Propose and implement forecasting improvements to enhance demand accuracy and efficiency.</li><li>Partner with SSCM (US stakeholders) to review KPIs, gather market insights, and translating market insights into actionable forecast…",
-      "experience": "2–4 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-26",
-      "deadline": null,
-      "location": "Bengaluru, India",
-      "url": "https://talent.lowes.com/in/en/job/JR-02661342/IND-Demand-Planner",
-      "source": "Phenom",
-      "collectedAt": "2026-10-12T20:05:45.545Z",
-      "checkedAt": "2026-12-10T14:40:04.766Z",
-      "status": "active"
-    },
-    {
-      "id": "smartrecruiters:NielsenIQ:744000163148569",
-      "company": "NielsenIQ",
-      "logo": "/brands/nielseniq.png",
-      "title": "Sales & Commission Data Governance Analyst",
-      "category": "Retail Data Analyst",
-      "description": "Responsibilities\n1. CRM Opportunity & Deal Validation (Core Accountability)\n• Review and validate all commissionable sales opportunities in CRM to ensure alignment with approved SIP rules and plan mechanics.\n• Validate contract attributes including:\nDeal value and revenue amount\nContract type and duration\nBooking and recognition logic (as defined for SIP)\nEligibility and timing for incentive credit\nEnsure accurate identification and attribution of all participants involved in a deal (e.g., primary seller, overlays, specialists).\n2. SIP Eligibility & Crediting Governance\n• Apply SIP policies consistently to determine whether opportunities meet eligibility requirements for commission credit.\n•…",
-      "experience": "2–4 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-23T07:10:36.357Z",
-      "deadline": null,
-      "location": "Pune, MH, India",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163148569-sales-commission-data-governance-analyst",
-      "source": "SmartRecruiters",
-      "collectedAt": "2026-11-23T07:56:24.935Z",
-      "checkedAt": "2026-12-10T14:40:04.766Z",
+      "checkedAt": "2026-12-11T15:29:12.992Z",
       "status": "active"
     },
     {
@@ -328,7 +368,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000162481749-ai-analyst-bi",
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-20T07:33:22.575Z",
-      "checkedAt": "2026-12-10T14:40:04.766Z",
+      "checkedAt": "2026-12-11T15:29:12.992Z",
       "status": "active"
     },
     {
@@ -348,7 +388,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02641482/IND-Analyst-Supply-Chain",
       "source": "Phenom",
       "collectedAt": "2026-11-19T07:41:50.767Z",
-      "checkedAt": "2026-12-10T14:40:04.766Z",
+      "checkedAt": "2026-12-11T15:29:12.992Z",
       "status": "active"
     },
     {
@@ -368,7 +408,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02614343/IND-Analyst-Cost-Insights-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-12T20:05:45.545Z",
-      "checkedAt": "2026-12-10T14:40:04.766Z",
+      "checkedAt": "2026-12-11T15:29:12.992Z",
       "status": "active"
     },
     {
@@ -388,7 +428,7 @@
       "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Sr-Analyst-Performance---Insights_R0000476917",
       "source": "Workday",
       "collectedAt": "2026-10-17T04:44:16.575Z",
-      "checkedAt": "2026-12-09T11:46:36.148Z",
+      "checkedAt": "2026-12-11T15:29:12.992Z",
       "status": "active"
     },
     {
@@ -408,7 +448,7 @@
       "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Associate-Planner_R0000448598-1",
       "source": "Workday",
       "collectedAt": "2026-10-12T20:54:24.791Z",
-      "checkedAt": "2026-12-09T11:46:36.148Z",
+      "checkedAt": "2026-12-11T15:29:12.992Z",
       "status": "active"
     },
     {
@@ -852,26 +892,6 @@
       "status": "expired"
     },
     {
-      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02703400",
-      "company": "Lowe's",
-      "logo": "/brands/lowes.png",
-      "title": "Senior Analyst, Pricing Analytics",
-      "category": "Retail Analyst",
-      "description": "Responsibilities</u></b></p><p><b><u>Core Responsibilities</u></b></p><ul><li>Translate pricing strategy and business objectives into analytics requirements. </li><li>Develop and implement processes for collecting, exploring, structuring, enhancing, and cleaning large datasets from both internal and external sources.</li><li>Conduct data validation, detect outliers, and perform root cause analysis to prepare data for statistical and machine learning models.</li><li>Research, design, and implement relevant statistical and machine learning models to solve specific business problems.</li><li>Ensure the accuracy of data science and machine learning model results and build trust in their…",
-      "experience": "3–6 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-12-07",
-      "deadline": null,
-      "location": "Bengaluru, India",
-      "url": "https://talent.lowes.com/in/en/job/JR-02703400/Senior-Analyst-Pricing-Analytics",
-      "source": "Phenom",
-      "collectedAt": "2026-11-14T06:48:01.316Z",
-      "checkedAt": "2026-12-09T11:46:36.148Z",
-      "status": "expired"
-    },
-    {
       "id": "smartrecruiters:NielsenIQ:744000165178089",
       "company": "NielsenIQ",
       "logo": "/brands/nielseniq.png",
@@ -1029,6 +1049,26 @@
       "source": "Phenom",
       "collectedAt": "2026-11-03T07:02:13.718Z",
       "checkedAt": "2026-11-29T07:46:02.771Z",
+      "status": "expired"
+    },
+    {
+      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02661342",
+      "company": "Lowe's",
+      "logo": "/brands/lowes.png",
+      "title": "IND_Demand Planner",
+      "category": "Demand Forecasting Analyst",
+      "description": "Responsibilities:</b></p><ul><li>Responsible for maintaining the highest degree of forecast at item and stores level based on industry trends and demand patterns.</li><li>Conduct forecast review and analysis to assess demand trends, measure forecast accuracy and recommend data-driven adjustments.</li><li>Collaborate with cross-functional teams to support product lifecycle milestones, ensuring accurate demand planning for new items.</li><li>Propose and implement forecasting improvements to enhance demand accuracy and efficiency.</li><li>Partner with SSCM (US stakeholders) to review KPIs, gather market insights, and translating market insights into actionable forecast…",
+      "experience": "2–4 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-11-26",
+      "deadline": null,
+      "location": "Bengaluru, India",
+      "url": "https://talent.lowes.com/in/en/job/JR-02661342/IND-Demand-Planner",
+      "source": "Phenom",
+      "collectedAt": "2026-10-12T20:05:45.545Z",
+      "checkedAt": "2026-12-10T14:40:04.766Z",
       "status": "expired"
     },
     {
