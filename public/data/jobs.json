@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:57:40.383Z",
+  "generatedAt": "2026-12-13T13:39:59.144Z",
   "sources": [
     {
       "company": "Target",
@@ -19,14 +19,14 @@
       "company": "TJX",
       "platform": "Workday",
       "url": "https://tjx.wd1.myworkdayjobs.com/TJX_EXTERNAL",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
       "company": "Dollar Tree",
       "platform": "Workday",
       "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
@@ -82,7 +82,7 @@
       "company": "P&G",
       "platform": "Workday",
       "url": "https://pg.wd5.myworkdayjobs.com/1000",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
@@ -117,14 +117,14 @@
       "company": "AB InBev",
       "platform": "Workday",
       "url": "https://abinbev.wd1.myworkdayjobs.com/IND",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
       "company": "Kimberly-Clark",
       "platform": "Workday",
       "url": "https://kimberlyclark.wd1.myworkdayjobs.com/GLOBAL",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
@@ -138,7 +138,7 @@
       "company": "C.H. Robinson",
       "platform": "Workday",
       "url": "https://chrobinson.wd5.myworkdayjobs.com/CHRobinson",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
@@ -188,7 +188,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02703400/Senior-Analyst-Pricing-Analytics",
       "source": "Phenom",
       "collectedAt": "2026-11-14T06:48:01.316Z",
-      "checkedAt": "2026-12-12T14:57:40.383Z",
+      "checkedAt": "2026-12-13T13:39:59.144Z",
       "status": "active"
     },
     {
@@ -208,7 +208,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166671434-sales-commission-data-governance-analyst",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-11T15:29:12.992Z",
-      "checkedAt": "2026-12-12T14:57:40.383Z",
+      "checkedAt": "2026-12-13T13:39:59.144Z",
       "status": "active"
     },
     {
@@ -228,7 +228,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02712176/IND-Senior-Analyst-BA-Digital-Category-Experience",
       "source": "Phenom",
       "collectedAt": "2026-12-11T15:29:12.992Z",
-      "checkedAt": "2026-12-12T14:57:40.383Z",
+      "checkedAt": "2026-12-13T13:39:59.144Z",
       "status": "active"
     },
     {
@@ -248,7 +248,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723440/Senior-Analyst-Merchandising-Category-Management",
       "source": "Phenom",
       "collectedAt": "2026-12-11T15:29:12.992Z",
-      "checkedAt": "2026-12-12T14:57:40.383Z",
+      "checkedAt": "2026-12-13T13:39:59.144Z",
       "status": "active"
     },
     {
@@ -288,7 +288,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166249649-principal-data-operations-analyst-python-and-cloud-experience-",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-10T14:40:04.766Z",
-      "checkedAt": "2026-12-12T14:57:40.383Z",
+      "checkedAt": "2026-12-13T13:39:59.144Z",
       "status": "active"
     },
     {
@@ -308,7 +308,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02651153/Analyst-Supply-Chain",
       "source": "Phenom",
       "collectedAt": "2026-10-30T06:06:39.215Z",
-      "checkedAt": "2026-12-12T14:57:40.383Z",
+      "checkedAt": "2026-12-13T13:39:59.144Z",
       "status": "active"
     },
     {
@@ -328,7 +328,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723435/Analyst-Category-Management-Item-Setup",
       "source": "Phenom",
       "collectedAt": "2026-12-08T11:03:46.672Z",
-      "checkedAt": "2026-12-12T14:57:40.383Z",
+      "checkedAt": "2026-12-13T13:39:59.144Z",
       "status": "active"
     },
     {
@@ -348,7 +348,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02671852/Analyst-BA-Pro-and-Services-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-31T06:00:21.737Z",
-      "checkedAt": "2026-12-12T14:57:40.383Z",
+      "checkedAt": "2026-12-13T13:39:59.144Z",
       "status": "active"
     },
     {
@@ -368,7 +368,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000162481749-ai-analyst-bi",
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-20T07:33:22.575Z",
-      "checkedAt": "2026-12-12T14:57:40.383Z",
+      "checkedAt": "2026-12-13T13:39:59.144Z",
       "status": "active"
     },
     {
@@ -388,7 +388,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02641482/IND-Analyst-Supply-Chain",
       "source": "Phenom",
       "collectedAt": "2026-11-19T07:41:50.767Z",
-      "checkedAt": "2026-12-12T14:57:40.383Z",
+      "checkedAt": "2026-12-13T13:39:59.144Z",
       "status": "active"
     },
     {
@@ -408,7 +408,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02614343/IND-Analyst-Cost-Insights-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-12T20:05:45.545Z",
-      "checkedAt": "2026-12-12T14:57:40.383Z",
+      "checkedAt": "2026-12-13T13:39:59.144Z",
       "status": "active"
     },
     {
@@ -852,46 +852,6 @@
       "status": "expired"
     },
     {
-      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02652504",
-      "company": "Lowe's",
-      "logo": "/brands/lowes.png",
-      "title": "Analyst Customer Insights",
-      "category": "Retail Data Analyst",
-      "description": "Responsibilities:</b></p><ul><li>Analyze Customer feedback, LTR, NPS data to understand in-market trends and where to focus to improve Customer experience using Medallia platform / create reports / dashboards using Medallia capabilities.</li><li>Work with our US (Mooresville) team to assist them in defining various reporting / analysis needs and building appropriate methodologies to provide actionable insights on Experience Metrics.</li><li>Identifying the appropriate univariate and multivariate analysis to identify key customer trends and insights – Segmentation, Bayesian Networks, Factor analysis etc.</li><li>Synthesize disparate sources of data—primary and secondary to develop cohesive…",
-      "experience": "1–3 Years",
-      "forFreshers": "yes",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-10-21",
-      "deadline": null,
-      "location": "Bengaluru, India",
-      "url": "https://talent.lowes.com/in/en/job/JR-02652504/Analyst-Customer-Insights",
-      "source": "Phenom",
-      "collectedAt": "2026-10-16T04:45:50.889Z",
-      "checkedAt": "2026-11-29T07:46:02.771Z",
-      "status": "expired"
-    },
-    {
-      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02685794",
-      "company": "Lowe's",
-      "logo": "/brands/lowes.png",
-      "title": "IND-Analyst_Marketplace Management",
-      "category": "Retail Analyst",
-      "description": "<p><b>Innovate in Bengaluru</b></p><p></p><p>This position is based at our on-site office in Bengaluru. Lowe's offers an ultramodern work environment, complete with cutting-edge technology, collaborative workspaces, an on-site gym and clinic, and other perks to enhance your work experience.  </p><p></p><p></p><p> </p><p> </p><p> </p><p></p><p><br /><i>Lowe's is an equal opportunity employer and administers all personnel practices without regard to race, color, religious creed, sex, gender, age, ancestry, national origin, mental or physical disability or medical condition, sexual orientation, gender identity or expression, marital status, military or veteran status, genetic information, or…",
-      "experience": null,
-      "forFreshers": "unknown",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-09",
-      "deadline": null,
-      "location": "Bengaluru, India",
-      "url": "https://talent.lowes.com/in/en/job/JR-02685794/IND-Analyst-Marketplace-Management",
-      "source": "Phenom",
-      "collectedAt": "2026-11-04T06:45:32.734Z",
-      "checkedAt": "2026-11-29T07:46:02.771Z",
-      "status": "expired"
-    },
-    {
       "id": "smartrecruiters:NielsenIQ:744000165178089",
       "company": "NielsenIQ",
       "logo": "/brands/nielseniq.png",
@@ -1032,26 +992,6 @@
       "status": "expired"
     },
     {
-      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02597328",
-      "company": "Lowe's",
-      "logo": "/brands/lowes.png",
-      "title": "Strategic Sourcing Analyst",
-      "category": "Supply Chain Analyst",
-      "description": "Responsibilities</u></b></p><ul><li>Supports the development and execution of competitive sourcing events, including RFPs, RFQs and RFIs, based on business requirements.</li><li>Develops baseline analyses, spend analyses and current-state assessments to support sourcing strategies and events.</li><li>Analyzes and consolidates supplier proposals, pricing and bid responses.</li><li>Conducts initial bid, pricing and commercial analyses for sourcing events.</li><li>Partners with the Market Intelligence team to conduct supplier and market research, identify potential suppliers, and provide analysis to support sourcing strategies, supplier selection and competitive sourcing events.</li><li>Creates…",
-      "experience": "3 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-27",
-      "deadline": null,
-      "location": "Bengaluru, India",
-      "url": "https://talent.lowes.com/in/en/job/JR-02597328/Sourcing-Analyst",
-      "source": "Phenom",
-      "collectedAt": "2026-11-03T07:02:13.718Z",
-      "checkedAt": "2026-11-29T07:46:02.771Z",
-      "status": "expired"
-    },
-    {
       "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02661342",
       "company": "Lowe's",
       "logo": "/brands/lowes.png",
@@ -1089,46 +1029,6 @@
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-26T08:40:26.391Z",
       "checkedAt": "2026-12-09T11:46:36.148Z",
-      "status": "expired"
-    },
-    {
-      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02681421",
-      "company": "Lowe's",
-      "logo": "/brands/lowes.png",
-      "title": "Senior Data Analyst_Analytics_Data Insights",
-      "category": "Retail Data Analyst",
-      "description": "Responsibilities</u></b></p><ul><li>Contribute to or build project plans, ensuring clear understanding of project requirements and timelines; translate complex business problems into smaller and easier analytical problems, provide guidance to more junior level analysts.</li><li>Communicate project timelines, scope and expectations to stakeholders.</li><li>Provide high quality and timely delivery with insights and recommendations.</li><li>Communicate analyses and insights to leaders by summarizing conclusions and solutions; translate analytics and statistics into clear, understandable themes for business leaders; identify specific analytic results that drive actionable…",
-      "experience": "5+ years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-18",
-      "deadline": null,
-      "location": "Bengaluru, India",
-      "url": "https://talent.lowes.com/in/en/job/JR-02681421/Senior-Data-Analyst-Analytics-Data-Insights",
-      "source": "Phenom",
-      "collectedAt": "2026-11-18T07:45:58.529Z",
-      "checkedAt": "2026-11-29T07:46:02.771Z",
-      "status": "expired"
-    },
-    {
-      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02685805",
-      "company": "Lowe's",
-      "logo": "/brands/lowes.png",
-      "title": "IND-Senior Analyst_Marketplace Management",
-      "category": "Retail Analyst",
-      "description": "Responsibilities:</b></p><br /><p><b>Core Responsibilities:</b></p><br /><p><b><u>Key Responsibilities:</u></b></p><ul><li>Provide onboarding support to welcome sellers onto lowes.com, shepherding them through all set-up steps/activities on DSCO/Rithum/Mirakl and other seller platforms as necessary.</li><li>Ensure all the appropriate seller information/ item attributes are captured, verified and uploaded to ensure sellers and products are listed and meet the necessary guardrails, aligned to Lowe’s data quality guidelines</li><li>Execute process/tasks assigned ensuring expected timelines are met to complete successful onboarding of seller and items without escalations owning individual…",
-      "experience": "4+ Years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-07",
-      "deadline": null,
-      "location": "Bengaluru, India",
-      "url": "https://talent.lowes.com/in/en/job/JR-02685805/IND-Senior-Analyst-Marketplace-Management",
-      "source": "Phenom",
-      "collectedAt": "2026-11-03T07:02:13.718Z",
-      "checkedAt": "2026-11-29T07:46:02.771Z",
       "status": "expired"
     },
     {
