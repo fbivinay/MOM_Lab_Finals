@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:31:06.665Z",
+  "generatedAt": "2026-12-20T05:25:30.363Z",
   "sources": [
     {
       "company": "Target",
@@ -26,7 +26,7 @@
       "company": "Dollar Tree",
       "platform": "Workday",
       "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
@@ -69,7 +69,7 @@
       "platform": "SmartRecruiters",
       "url": "https://careers.smartrecruiters.com/NielsenIQ",
       "ok": true,
-      "jobs": 3
+      "jobs": 4
     },
     {
       "company": "dunnhumby",
@@ -138,7 +138,7 @@
       "company": "C.H. Robinson",
       "platform": "Workday",
       "url": "https://chrobinson.wd5.myworkdayjobs.com/CHRobinson",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
@@ -159,7 +159,7 @@
       "company": "Fractal",
       "platform": "Workday",
       "url": "https://fractal.wd1.myworkdayjobs.com/Careers",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
@@ -171,6 +171,26 @@
     }
   ],
   "jobs": [
+    {
+      "id": "smartrecruiters:NielsenIQ:744000167999229",
+      "company": "NielsenIQ",
+      "logo": "/brands/nielseniq.png",
+      "title": "Principal Data Operations Analyst (Team Coordinator/Team Handling)",
+      "category": "Retail Data Analyst",
+      "description": "Responsibilities:\nBAU Production (Expert-Level Execution)\nPerform advanced data coding, data matching, and transformation tasks.\nRun thorough quality checks to ensure data accuracy and consistency.\nAudit the applied stakeholder-requested changes to datasets with precision.\nEnsure timely and accurate delivery of data outputs as per SLAs.\nOwnership of Production Workflow\nMaintain and audit team trackers to monitor task completion and quality.\nEnsure all production activities are documented and compliant with process standards.\nIssue Resolution s RCA\nLead investigations into data or delivery issues and conduct Root Cause Analysis (RCA).\nCollaborate with the team to implement corrective and…",
+      "experience": "4+ years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-19T12:35:25.479Z",
+      "deadline": null,
+      "location": "Gurgaon, HR, India",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167999229-principal-data-operations-analyst-team-coordinator-team-handling-",
+      "source": "SmartRecruiters",
+      "collectedAt": "2026-12-20T05:25:30.363Z",
+      "checkedAt": "2026-12-20T05:25:30.363Z",
+      "status": "active"
+    },
     {
       "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02723435",
       "company": "Lowe's",
@@ -188,7 +208,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723435/Analyst-Category-Management-Item-Setup",
       "source": "Phenom",
       "collectedAt": "2026-12-08T11:03:46.672Z",
-      "checkedAt": "2026-12-19T05:31:06.665Z",
+      "checkedAt": "2026-12-20T05:25:30.363Z",
       "status": "active"
     },
     {
@@ -208,7 +228,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723440/Senior-Analyst-Merchandising-Category-Management",
       "source": "Phenom",
       "collectedAt": "2026-12-11T15:29:12.992Z",
-      "checkedAt": "2026-12-19T05:31:06.665Z",
+      "checkedAt": "2026-12-20T05:25:30.363Z",
       "status": "active"
     },
     {
@@ -228,7 +248,7 @@
       "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651837-senior-executive-growth-marketing-analytics",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-15T19:42:05.835Z",
-      "checkedAt": "2026-12-19T05:31:06.665Z",
+      "checkedAt": "2026-12-20T05:25:30.363Z",
       "status": "active"
     },
     {
@@ -248,7 +268,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02703400/Senior-Analyst-Pricing-Analytics",
       "source": "Phenom",
       "collectedAt": "2026-11-14T06:48:01.316Z",
-      "checkedAt": "2026-12-19T05:31:06.665Z",
+      "checkedAt": "2026-12-20T05:25:30.363Z",
       "status": "active"
     },
     {
@@ -268,7 +288,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166671434-sales-commission-data-governance-analyst",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-11T15:29:12.992Z",
-      "checkedAt": "2026-12-19T05:31:06.665Z",
+      "checkedAt": "2026-12-20T05:25:30.363Z",
       "status": "active"
     },
     {
@@ -288,7 +308,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166249649-principal-data-operations-analyst-python-and-cloud-experience-",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-10T14:40:04.766Z",
-      "checkedAt": "2026-12-19T05:31:06.665Z",
+      "checkedAt": "2026-12-20T05:25:30.363Z",
       "status": "active"
     },
     {
@@ -308,7 +328,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02651153/Analyst-Supply-Chain",
       "source": "Phenom",
       "collectedAt": "2026-10-30T06:06:39.215Z",
-      "checkedAt": "2026-12-19T05:31:06.665Z",
+      "checkedAt": "2026-12-20T05:25:30.363Z",
       "status": "active"
     },
     {
@@ -328,7 +348,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02671852/Analyst-BA-Pro-and-Services-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-31T06:00:21.737Z",
-      "checkedAt": "2026-12-19T05:31:06.665Z",
+      "checkedAt": "2026-12-20T05:25:30.363Z",
       "status": "active"
     },
     {
@@ -348,7 +368,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02597328/Strategic-Sourcing-Analyst",
       "source": "Phenom",
       "collectedAt": "2026-12-15T19:42:05.835Z",
-      "checkedAt": "2026-12-19T05:31:06.665Z",
+      "checkedAt": "2026-12-20T05:25:30.363Z",
       "status": "active"
     },
     {
@@ -368,7 +388,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000162481749-ai-analyst-bi",
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-20T07:33:22.575Z",
-      "checkedAt": "2026-12-19T05:31:06.665Z",
+      "checkedAt": "2026-12-20T05:25:30.363Z",
       "status": "active"
     },
     {
@@ -388,7 +408,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02614343/IND-Analyst-Cost-Insights-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-12T20:05:45.545Z",
-      "checkedAt": "2026-12-19T05:31:06.665Z",
+      "checkedAt": "2026-12-20T05:25:30.363Z",
       "status": "active"
     },
     {
@@ -408,7 +428,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02681421/Senior-Data-Analyst-Analytics-Data-Insights",
       "source": "Phenom",
       "collectedAt": "2026-12-19T05:31:06.665Z",
-      "checkedAt": "2026-12-19T05:31:06.665Z",
+      "checkedAt": "2026-12-20T05:25:30.363Z",
       "status": "active"
     },
     {
@@ -929,26 +949,6 @@
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-05T08:09:24.702Z",
       "checkedAt": "2026-12-06T07:54:40.111Z",
-      "status": "expired"
-    },
-    {
-      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02685101",
-      "company": "Lowe's",
-      "logo": "/brands/lowes.png",
-      "title": "IND_Analyst-Marketplace Seller Support",
-      "category": "Retail Analyst",
-      "description": "Responsibilities:</b></p><br /><ul><li>Handle routine seller support tickets using established SOPs, templates, and documented guidance.</li></ul><br /><ul><li>Provide timely responses and maintain consistent follow-up on assigned open cases. Accurately document case details, actions taken, and next steps in Salesforce.</li></ul><br /><ul><li>Escalate non-standard, ambiguous, or complex issues to Analysts or Senior Analysts. Follow defined workflows, quality standards, and documentation expectations. Maintain queue discipline and support productivity and backlog goals.</li></ul><br /><ul><li>Flag recurring questions or knowledge gaps encountered during case handling.</li></ul><br…",
-      "experience": "2–4 Years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-12-04",
-      "deadline": null,
-      "location": "Bengaluru, India",
-      "url": "https://talent.lowes.com/in/en/job/JR-02685101/IND-Analyst-Marketplace-Seller-Support",
-      "source": "Phenom",
-      "collectedAt": "2026-10-31T06:00:21.737Z",
-      "checkedAt": "2026-12-05T08:09:24.702Z",
       "status": "expired"
     },
     {
