@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:25:30.363Z",
+  "generatedAt": "2026-12-21T05:58:05.932Z",
   "sources": [
     {
       "company": "Target",
@@ -13,7 +13,7 @@
       "platform": "Phenom",
       "url": "https://talent.lowes.com/in/en",
       "ok": true,
-      "jobs": 9
+      "jobs": 10
     },
     {
       "company": "TJX",
@@ -26,7 +26,7 @@
       "company": "Dollar Tree",
       "platform": "Workday",
       "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
@@ -172,6 +172,26 @@
   ],
   "jobs": [
     {
+      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02712639",
+      "company": "Lowe's",
+      "logo": "/brands/lowes.png",
+      "title": "Sr Analyst_Financial Planning & Analysis",
+      "category": "Retail Analyst",
+      "description": "responsibilities</u></b></p><p>Own forecasting for complex non-departmental expense line items</p><p>Perform variance analysis and identify key business drivers, risks, and opportunities</p><p>Build and enhance financial models to support forecasting and decision-making</p><p>Partner with business stakeholders across SSC-B and SSC-M to understand assumptions and forecast changes</p><p>Prepare executive-level reporting, commentary, and ad hoc financial analysis</p><p>Drive process improvements and automation opportunities</p><br /><p><b><u>Years of Experience</u></b></p><p>5+ year's Of overall experience</p><br /><p><b><u>Education Qualification</u></b></p><p>Bachelor’s or master's in…",
+      "experience": "5+ year",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-21",
+      "deadline": null,
+      "location": "Bengaluru, India",
+      "url": "https://talent.lowes.com/in/en/job/JR-02712639/Sr-Analyst-Financial-Planning-Analysis",
+      "source": "Phenom",
+      "collectedAt": "2026-12-21T05:58:05.932Z",
+      "checkedAt": "2026-12-21T05:58:05.932Z",
+      "status": "active"
+    },
+    {
       "id": "smartrecruiters:NielsenIQ:744000167999229",
       "company": "NielsenIQ",
       "logo": "/brands/nielseniq.png",
@@ -188,7 +208,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167999229-principal-data-operations-analyst-team-coordinator-team-handling-",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-20T05:25:30.363Z",
-      "checkedAt": "2026-12-20T05:25:30.363Z",
+      "checkedAt": "2026-12-21T05:58:05.932Z",
       "status": "active"
     },
     {
@@ -208,7 +228,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723435/Analyst-Category-Management-Item-Setup",
       "source": "Phenom",
       "collectedAt": "2026-12-08T11:03:46.672Z",
-      "checkedAt": "2026-12-20T05:25:30.363Z",
+      "checkedAt": "2026-12-21T05:58:05.932Z",
       "status": "active"
     },
     {
@@ -228,7 +248,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723440/Senior-Analyst-Merchandising-Category-Management",
       "source": "Phenom",
       "collectedAt": "2026-12-11T15:29:12.992Z",
-      "checkedAt": "2026-12-20T05:25:30.363Z",
+      "checkedAt": "2026-12-21T05:58:05.932Z",
       "status": "active"
     },
     {
@@ -248,7 +268,7 @@
       "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651837-senior-executive-growth-marketing-analytics",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-15T19:42:05.835Z",
-      "checkedAt": "2026-12-20T05:25:30.363Z",
+      "checkedAt": "2026-12-21T05:58:05.932Z",
       "status": "active"
     },
     {
@@ -268,7 +288,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02703400/Senior-Analyst-Pricing-Analytics",
       "source": "Phenom",
       "collectedAt": "2026-11-14T06:48:01.316Z",
-      "checkedAt": "2026-12-20T05:25:30.363Z",
+      "checkedAt": "2026-12-21T05:58:05.932Z",
       "status": "active"
     },
     {
@@ -288,7 +308,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166671434-sales-commission-data-governance-analyst",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-11T15:29:12.992Z",
-      "checkedAt": "2026-12-20T05:25:30.363Z",
+      "checkedAt": "2026-12-21T05:58:05.932Z",
       "status": "active"
     },
     {
@@ -308,7 +328,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166249649-principal-data-operations-analyst-python-and-cloud-experience-",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-10T14:40:04.766Z",
-      "checkedAt": "2026-12-20T05:25:30.363Z",
+      "checkedAt": "2026-12-21T05:58:05.932Z",
       "status": "active"
     },
     {
@@ -328,7 +348,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02651153/Analyst-Supply-Chain",
       "source": "Phenom",
       "collectedAt": "2026-10-30T06:06:39.215Z",
-      "checkedAt": "2026-12-20T05:25:30.363Z",
+      "checkedAt": "2026-12-21T05:58:05.932Z",
       "status": "active"
     },
     {
@@ -348,7 +368,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02671852/Analyst-BA-Pro-and-Services-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-31T06:00:21.737Z",
-      "checkedAt": "2026-12-20T05:25:30.363Z",
+      "checkedAt": "2026-12-21T05:58:05.932Z",
       "status": "active"
     },
     {
@@ -368,7 +388,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02597328/Strategic-Sourcing-Analyst",
       "source": "Phenom",
       "collectedAt": "2026-12-15T19:42:05.835Z",
-      "checkedAt": "2026-12-20T05:25:30.363Z",
+      "checkedAt": "2026-12-21T05:58:05.932Z",
       "status": "active"
     },
     {
@@ -388,7 +408,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000162481749-ai-analyst-bi",
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-20T07:33:22.575Z",
-      "checkedAt": "2026-12-20T05:25:30.363Z",
+      "checkedAt": "2026-12-21T05:58:05.932Z",
       "status": "active"
     },
     {
@@ -408,7 +428,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02614343/IND-Analyst-Cost-Insights-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-12T20:05:45.545Z",
-      "checkedAt": "2026-12-20T05:25:30.363Z",
+      "checkedAt": "2026-12-21T05:58:05.932Z",
       "status": "active"
     },
     {
@@ -428,7 +448,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02681421/Senior-Data-Analyst-Analytics-Data-Insights",
       "source": "Phenom",
       "collectedAt": "2026-12-19T05:31:06.665Z",
-      "checkedAt": "2026-12-20T05:25:30.363Z",
+      "checkedAt": "2026-12-21T05:58:05.932Z",
       "status": "active"
     },
     {
@@ -909,46 +929,6 @@
       "source": "Workday",
       "collectedAt": "2026-10-16T04:45:50.889Z",
       "checkedAt": "2026-12-11T15:29:12.992Z",
-      "status": "expired"
-    },
-    {
-      "id": "smartrecruiters:NielsenIQ:744000165178089",
-      "company": "NielsenIQ",
-      "logo": "/brands/nielseniq.png",
-      "title": "Principal Data Operations Analyst (Automation)",
-      "category": "Retail Data Analyst",
-      "description": "Responsibilities:\nBAU Production (Expert-Level Execution)\nPerform advanced data coding, data matching, and transformation tasks.\nRun thorough quality checks to ensure data accuracy and consistency.\nAudit the applied stakeholder-requested changes to datasets with precision.\nEnsure timely and accurate delivery of data outputs as per SLAs.\nOwnership of Production Workflow\nMaintain and audit team trackers to monitor task completion and quality.\nEnsure all production activities are documented and compliant with process standards.\nIssue Resolution s RCA\nLead investigations into data or delivery issues and conduct Root Cause Analysis (RCA).\nCollaborate with the team to implement corrective and…",
-      "experience": "4+ years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-12-04T07:45:03.607Z",
-      "deadline": null,
-      "location": "Gurgaon, HR, India",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165178089-principal-data-operations-analyst-automation-",
-      "source": "SmartRecruiters",
-      "collectedAt": "2026-12-05T08:09:24.702Z",
-      "checkedAt": "2026-12-06T07:54:40.111Z",
-      "status": "expired"
-    },
-    {
-      "id": "smartrecruiters:NielsenIQ:744000165172380",
-      "company": "NielsenIQ",
-      "logo": "/brands/nielseniq.png",
-      "title": "Senior Data Operations Analyst, One Platform, Stat Ops",
-      "category": "Retail Data Analyst",
-      "description": "Responsibilities\nPlatform Setup & Rollout Execution\nSupport initial setup and configuration activities in Madras as part of One Platform onboarding of clients across countries. Using the available automation tools and load functionalities\nExecutes the checks on data correctness.\nSupports the RCA in case of issues identified during the checks\nExecutes corrections needed in Madras when needed as an outcome of the RCA on identified issues\nBAU Operations & Monitoring\nPerform day‑to‑day operational monitoring of Madras processes as part of One Platform in BAU.\nIdentify, analyse, and support resolution of operational issues across platform flows.\nParticipate actively in regular platform governance…",
-      "experience": "2–4 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-12-04T06:34:32.055Z",
-      "deadline": null,
-      "location": "Gurgaon, HR, India",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165172380-senior-data-operations-analyst-one-platform-stat-ops",
-      "source": "SmartRecruiters",
-      "collectedAt": "2026-12-05T08:09:24.702Z",
-      "checkedAt": "2026-12-06T07:54:40.111Z",
       "status": "expired"
     },
     {
