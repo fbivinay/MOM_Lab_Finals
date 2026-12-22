@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:58:05.932Z",
+  "generatedAt": "2026-12-22T06:53:25.675Z",
   "sources": [
     {
       "company": "Target",
@@ -13,7 +13,7 @@
       "platform": "Phenom",
       "url": "https://talent.lowes.com/in/en",
       "ok": true,
-      "jobs": 10
+      "jobs": 9
     },
     {
       "company": "TJX",
@@ -82,7 +82,7 @@
       "company": "P&G",
       "platform": "Workday",
       "url": "https://pg.wd5.myworkdayjobs.com/1000",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
@@ -182,13 +182,33 @@
       "forFreshers": "no",
       "employmentType": "Full-time",
       "salary": null,
-      "postedAt": "2026-12-21",
+      "postedAt": "2026-12-22",
       "deadline": null,
       "location": "Bengaluru, India",
       "url": "https://talent.lowes.com/in/en/job/JR-02712639/Sr-Analyst-Financial-Planning-Analysis",
       "source": "Phenom",
       "collectedAt": "2026-12-21T05:58:05.932Z",
-      "checkedAt": "2026-12-21T05:58:05.932Z",
+      "checkedAt": "2026-12-22T06:53:25.675Z",
+      "status": "active"
+    },
+    {
+      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02614343",
+      "company": "Lowe's",
+      "logo": "/brands/lowes.png",
+      "title": "IND_Analyst Cost Insights & Reporting",
+      "category": "Retail Data Analyst",
+      "description": "Responsibilities:</b></p><p>Core Responsibilities: Partner with domain leaders to understand the requirements Research and document the requirements in collaboration with IT Finance Develop wireframes and seek feedback from end users Propose and present solution/analysis/recommendations to end users Create solutions addressing the specific challenge using various tools Create and maintain documentation of processes Act as a consultant to end users for recommendation on tools and technical feasibility</p><p></p><p><b>III. Years of Experience:</b></p><p>2-5 years of experience in the domain of Reporting & Analytics / Power BI Development Education Qualification & Certifications…",
+      "experience": "2–5 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-22",
+      "deadline": null,
+      "location": "Bengaluru, India",
+      "url": "https://talent.lowes.com/in/en/job/JR-02614343/IND-Analyst-Cost-Insights-Reporting",
+      "source": "Phenom",
+      "collectedAt": "2026-10-12T20:05:45.545Z",
+      "checkedAt": "2026-12-22T06:53:25.675Z",
       "status": "active"
     },
     {
@@ -208,7 +228,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167999229-principal-data-operations-analyst-team-coordinator-team-handling-",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-20T05:25:30.363Z",
-      "checkedAt": "2026-12-21T05:58:05.932Z",
+      "checkedAt": "2026-12-22T06:53:25.675Z",
       "status": "active"
     },
     {
@@ -228,7 +248,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723435/Analyst-Category-Management-Item-Setup",
       "source": "Phenom",
       "collectedAt": "2026-12-08T11:03:46.672Z",
-      "checkedAt": "2026-12-21T05:58:05.932Z",
+      "checkedAt": "2026-12-22T06:53:25.675Z",
       "status": "active"
     },
     {
@@ -248,7 +268,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723440/Senior-Analyst-Merchandising-Category-Management",
       "source": "Phenom",
       "collectedAt": "2026-12-11T15:29:12.992Z",
-      "checkedAt": "2026-12-21T05:58:05.932Z",
+      "checkedAt": "2026-12-22T06:53:25.675Z",
       "status": "active"
     },
     {
@@ -268,7 +288,7 @@
       "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651837-senior-executive-growth-marketing-analytics",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-15T19:42:05.835Z",
-      "checkedAt": "2026-12-21T05:58:05.932Z",
+      "checkedAt": "2026-12-22T06:53:25.675Z",
       "status": "active"
     },
     {
@@ -288,7 +308,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02703400/Senior-Analyst-Pricing-Analytics",
       "source": "Phenom",
       "collectedAt": "2026-11-14T06:48:01.316Z",
-      "checkedAt": "2026-12-21T05:58:05.932Z",
+      "checkedAt": "2026-12-22T06:53:25.675Z",
       "status": "active"
     },
     {
@@ -308,7 +328,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166671434-sales-commission-data-governance-analyst",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-11T15:29:12.992Z",
-      "checkedAt": "2026-12-21T05:58:05.932Z",
+      "checkedAt": "2026-12-22T06:53:25.675Z",
       "status": "active"
     },
     {
@@ -328,7 +348,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166249649-principal-data-operations-analyst-python-and-cloud-experience-",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-10T14:40:04.766Z",
-      "checkedAt": "2026-12-21T05:58:05.932Z",
+      "checkedAt": "2026-12-22T06:53:25.675Z",
       "status": "active"
     },
     {
@@ -348,7 +368,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02651153/Analyst-Supply-Chain",
       "source": "Phenom",
       "collectedAt": "2026-10-30T06:06:39.215Z",
-      "checkedAt": "2026-12-21T05:58:05.932Z",
+      "checkedAt": "2026-12-22T06:53:25.675Z",
       "status": "active"
     },
     {
@@ -368,27 +388,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02671852/Analyst-BA-Pro-and-Services-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-31T06:00:21.737Z",
-      "checkedAt": "2026-12-21T05:58:05.932Z",
-      "status": "active"
-    },
-    {
-      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02597328",
-      "company": "Lowe's",
-      "logo": "/brands/lowes.png",
-      "title": "Strategic Sourcing Analyst",
-      "category": "Supply Chain Analyst",
-      "description": "Responsibilities</u></b></p><ul><li>Supports the development and execution of competitive sourcing events, including RFPs, RFQs and RFIs, based on business requirements.</li><li>Develops baseline analyses, spend analyses and current-state assessments to support sourcing strategies and events.</li><li>Analyzes and consolidates supplier proposals, pricing and bid responses.</li><li>Conducts initial bid, pricing and commercial analyses for sourcing events.</li><li>Partners with the Market Intelligence team to conduct supplier and market research, identify potential suppliers, and provide analysis to support sourcing strategies, supplier selection and competitive sourcing events.</li><li>Creates…",
-      "experience": "3 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-27",
-      "deadline": null,
-      "location": "Bengaluru, India",
-      "url": "https://talent.lowes.com/in/en/job/JR-02597328/Strategic-Sourcing-Analyst",
-      "source": "Phenom",
-      "collectedAt": "2026-12-15T19:42:05.835Z",
-      "checkedAt": "2026-12-21T05:58:05.932Z",
+      "checkedAt": "2026-12-22T06:53:25.675Z",
       "status": "active"
     },
     {
@@ -408,27 +408,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000162481749-ai-analyst-bi",
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-20T07:33:22.575Z",
-      "checkedAt": "2026-12-21T05:58:05.932Z",
-      "status": "active"
-    },
-    {
-      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02614343",
-      "company": "Lowe's",
-      "logo": "/brands/lowes.png",
-      "title": "IND_Analyst Cost Insights & Reporting",
-      "category": "Retail Data Analyst",
-      "description": "Responsibilities:</b></p><p>Core Responsibilities: Partner with domain leaders to understand the requirements Research and document the requirements in collaboration with IT Finance Develop wireframes and seek feedback from end users Propose and present solution/analysis/recommendations to end users Create solutions addressing the specific challenge using various tools Create and maintain documentation of processes Act as a consultant to end users for recommendation on tools and technical feasibility</p><p></p><p><b>III. Years of Experience:</b></p><p>2-5 years of experience in the domain of Reporting & Analytics / Power BI Development Education Qualification & Certifications…",
-      "experience": "2–5 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-19",
-      "deadline": null,
-      "location": "Bengaluru, India",
-      "url": "https://talent.lowes.com/in/en/job/JR-02614343/IND-Analyst-Cost-Insights-Reporting",
-      "source": "Phenom",
-      "collectedAt": "2026-10-12T20:05:45.545Z",
-      "checkedAt": "2026-12-21T05:58:05.932Z",
+      "checkedAt": "2026-12-22T06:53:25.675Z",
       "status": "active"
     },
     {
@@ -448,7 +428,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02681421/Senior-Data-Analyst-Analytics-Data-Insights",
       "source": "Phenom",
       "collectedAt": "2026-12-19T05:31:06.665Z",
-      "checkedAt": "2026-12-21T05:58:05.932Z",
+      "checkedAt": "2026-12-22T06:53:25.675Z",
       "status": "active"
     },
     {
@@ -972,6 +952,26 @@
       "status": "expired"
     },
     {
+      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02597328",
+      "company": "Lowe's",
+      "logo": "/brands/lowes.png",
+      "title": "Strategic Sourcing Analyst",
+      "category": "Supply Chain Analyst",
+      "description": "Responsibilities</u></b></p><ul><li>Supports the development and execution of competitive sourcing events, including RFPs, RFQs and RFIs, based on business requirements.</li><li>Develops baseline analyses, spend analyses and current-state assessments to support sourcing strategies and events.</li><li>Analyzes and consolidates supplier proposals, pricing and bid responses.</li><li>Conducts initial bid, pricing and commercial analyses for sourcing events.</li><li>Partners with the Market Intelligence team to conduct supplier and market research, identify potential suppliers, and provide analysis to support sourcing strategies, supplier selection and competitive sourcing events.</li><li>Creates…",
+      "experience": "3 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-11-27",
+      "deadline": null,
+      "location": "Bengaluru, India",
+      "url": "https://talent.lowes.com/in/en/job/JR-02597328/Strategic-Sourcing-Analyst",
+      "source": "Phenom",
+      "collectedAt": "2026-12-15T19:42:05.835Z",
+      "checkedAt": "2026-12-21T05:58:05.932Z",
+      "status": "expired"
+    },
+    {
       "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02661342",
       "company": "Lowe's",
       "logo": "/brands/lowes.png",
@@ -1029,46 +1029,6 @@
       "source": "Phenom",
       "collectedAt": "2026-11-19T07:41:50.767Z",
       "checkedAt": "2026-12-17T06:16:16.594Z",
-      "status": "expired"
-    },
-    {
-      "id": "smartrecruiters:NielsenIQ:744000160161649",
-      "company": "NielsenIQ",
-      "logo": "/brands/nielseniq.png",
-      "title": "Senior Data Operations Analyst, NIQ One Platform",
-      "category": "Retail Data Analyst",
-      "description": "Responsibilities\nPlatform Setup & Rollout Execution\nSupport initial setup and configuration activities in eClipse/NRSP as part of One Platform onboarding of clients across countries. Using the available automation tools and load functionalities\nExecutes the output checks on both data correctness as well as the client specifications. Using automated comparison tools\nSupports the RCA in case of issues identified during the output checks\nExecutes corrections needed in eClipse/NRSP when needed as an outcome of the RCA on identified issues\nBAU Operations & Monitoring\nPerform day‑to‑day operational monitoring of One Platform processes in BAU.\nIdentify, analyse, and support resolution of…",
-      "experience": "2–3 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-06T10:12:48.300Z",
-      "deadline": null,
-      "location": "Gurgaon, , India",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000160161649-senior-data-operations-analyst-niq-one-platform",
-      "source": "SmartRecruiters",
-      "collectedAt": "2026-11-07T06:18:11.278Z",
-      "checkedAt": "2026-12-07T08:41:38.115Z",
-      "status": "expired"
-    },
-    {
-      "id": "smartrecruiters:NielsenIQ:744000160161419",
-      "company": "NielsenIQ",
-      "logo": "/brands/nielseniq.png",
-      "title": "Principal Data Operations Analyst, NIQ One Platform",
-      "category": "Retail Data Analyst",
-      "description": "The One Platform Principal Operations analyst Data Output plays a key execution role in the rollout, setup, and validation client output in our One Platform ecosystem, with a strong focus on eClipse/NRSP and its integration with upstream and downstream platforms for the set up and BAU maintenance (e.g., OGRDS, Delivery Management, On Demand, Sirval, Madras and T&D DWH). On the validation part focus will be on data correctness and client specification correctness across all dimensions\nThis role is designed for an execution analyst who ensures that client set up in One Platform is executed properly and according to the country rollout schedule, validates the client output vs. Legacy and vs.…",
-      "experience": "4–6 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-06T10:11:45.656Z",
-      "deadline": null,
-      "location": "Gurgoan, , India",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000160161419-principal-data-operations-analyst-niq-one-platform",
-      "source": "SmartRecruiters",
-      "collectedAt": "2026-11-07T06:18:11.278Z",
-      "checkedAt": "2026-12-07T08:41:38.115Z",
       "status": "expired"
     }
   ]
