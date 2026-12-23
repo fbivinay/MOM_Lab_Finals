@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T06:53:25.675Z",
+  "generatedAt": "2026-12-23T06:20:30.914Z",
   "sources": [
     {
       "company": "Target",
@@ -26,7 +26,7 @@
       "company": "Dollar Tree",
       "platform": "Workday",
       "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
@@ -82,7 +82,7 @@
       "company": "P&G",
       "platform": "Workday",
       "url": "https://pg.wd5.myworkdayjobs.com/1000",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
@@ -182,13 +182,33 @@
       "forFreshers": "no",
       "employmentType": "Full-time",
       "salary": null,
-      "postedAt": "2026-12-22",
+      "postedAt": "2026-12-23",
       "deadline": null,
       "location": "Bengaluru, India",
       "url": "https://talent.lowes.com/in/en/job/JR-02712639/Sr-Analyst-Financial-Planning-Analysis",
       "source": "Phenom",
       "collectedAt": "2026-12-21T05:58:05.932Z",
-      "checkedAt": "2026-12-22T06:53:25.675Z",
+      "checkedAt": "2026-12-23T06:20:30.914Z",
+      "status": "active"
+    },
+    {
+      "id": "smartrecruiters:NielsenIQ:744000168516933",
+      "company": "NielsenIQ",
+      "logo": "/brands/nielseniq.png",
+      "title": "Apprentice - Data Operations Analyst",
+      "category": "Retail Data Analyst",
+      "description": "Apprentice_ DOA\n9 Months of Contract\nStipend - 9 Months\nPursuing or max 2026 pass out\nNON Tech Candidates are required\nOur Benefits\nFlexible working environment\nVolunteer time off\nLinkedIn Learning\nEmployee-Assistance-Program (EAP)\nNIQ may utilize artificial intelligence (AI) tools at various stages of the recruitment process, including résumé screening, candidate assessments, interview scheduling, job matching, communication support, and certain administrative tasks that help streamline workflows. These tools are intended to improve efficiency and support fair and consistent evaluation based on job-related criteria. All use of AI is governed by NIQ’s principles of fairness, transparency,…",
+      "experience": "Mid-Senior Level",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-22T12:46:55.225Z",
+      "deadline": null,
+      "location": "Vadodara, GJ, India",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000168516933-apprentice-data-operations-analyst",
+      "source": "SmartRecruiters",
+      "collectedAt": "2026-12-23T06:20:30.914Z",
+      "checkedAt": "2026-12-23T06:20:30.914Z",
       "status": "active"
     },
     {
@@ -208,27 +228,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02614343/IND-Analyst-Cost-Insights-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-12T20:05:45.545Z",
-      "checkedAt": "2026-12-22T06:53:25.675Z",
-      "status": "active"
-    },
-    {
-      "id": "smartrecruiters:NielsenIQ:744000167999229",
-      "company": "NielsenIQ",
-      "logo": "/brands/nielseniq.png",
-      "title": "Principal Data Operations Analyst (Team Coordinator/Team Handling)",
-      "category": "Retail Data Analyst",
-      "description": "Responsibilities:\nBAU Production (Expert-Level Execution)\nPerform advanced data coding, data matching, and transformation tasks.\nRun thorough quality checks to ensure data accuracy and consistency.\nAudit the applied stakeholder-requested changes to datasets with precision.\nEnsure timely and accurate delivery of data outputs as per SLAs.\nOwnership of Production Workflow\nMaintain and audit team trackers to monitor task completion and quality.\nEnsure all production activities are documented and compliant with process standards.\nIssue Resolution s RCA\nLead investigations into data or delivery issues and conduct Root Cause Analysis (RCA).\nCollaborate with the team to implement corrective and…",
-      "experience": "4+ years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-12-19T12:35:25.479Z",
-      "deadline": null,
-      "location": "Gurgaon, HR, India",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167999229-principal-data-operations-analyst-team-coordinator-team-handling-",
-      "source": "SmartRecruiters",
-      "collectedAt": "2026-12-20T05:25:30.363Z",
-      "checkedAt": "2026-12-22T06:53:25.675Z",
+      "checkedAt": "2026-12-23T06:20:30.914Z",
       "status": "active"
     },
     {
@@ -248,7 +248,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723435/Analyst-Category-Management-Item-Setup",
       "source": "Phenom",
       "collectedAt": "2026-12-08T11:03:46.672Z",
-      "checkedAt": "2026-12-22T06:53:25.675Z",
+      "checkedAt": "2026-12-23T06:20:30.914Z",
       "status": "active"
     },
     {
@@ -268,7 +268,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723440/Senior-Analyst-Merchandising-Category-Management",
       "source": "Phenom",
       "collectedAt": "2026-12-11T15:29:12.992Z",
-      "checkedAt": "2026-12-22T06:53:25.675Z",
+      "checkedAt": "2026-12-23T06:20:30.914Z",
       "status": "active"
     },
     {
@@ -288,7 +288,7 @@
       "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651837-senior-executive-growth-marketing-analytics",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-15T19:42:05.835Z",
-      "checkedAt": "2026-12-22T06:53:25.675Z",
+      "checkedAt": "2026-12-23T06:20:30.914Z",
       "status": "active"
     },
     {
@@ -308,7 +308,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02703400/Senior-Analyst-Pricing-Analytics",
       "source": "Phenom",
       "collectedAt": "2026-11-14T06:48:01.316Z",
-      "checkedAt": "2026-12-22T06:53:25.675Z",
+      "checkedAt": "2026-12-23T06:20:30.914Z",
       "status": "active"
     },
     {
@@ -328,7 +328,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166671434-sales-commission-data-governance-analyst",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-11T15:29:12.992Z",
-      "checkedAt": "2026-12-22T06:53:25.675Z",
+      "checkedAt": "2026-12-23T06:20:30.914Z",
       "status": "active"
     },
     {
@@ -348,7 +348,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166249649-principal-data-operations-analyst-python-and-cloud-experience-",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-10T14:40:04.766Z",
-      "checkedAt": "2026-12-22T06:53:25.675Z",
+      "checkedAt": "2026-12-23T06:20:30.914Z",
       "status": "active"
     },
     {
@@ -368,7 +368,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02651153/Analyst-Supply-Chain",
       "source": "Phenom",
       "collectedAt": "2026-10-30T06:06:39.215Z",
-      "checkedAt": "2026-12-22T06:53:25.675Z",
+      "checkedAt": "2026-12-23T06:20:30.914Z",
       "status": "active"
     },
     {
@@ -388,7 +388,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02671852/Analyst-BA-Pro-and-Services-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-31T06:00:21.737Z",
-      "checkedAt": "2026-12-22T06:53:25.675Z",
+      "checkedAt": "2026-12-23T06:20:30.914Z",
       "status": "active"
     },
     {
@@ -408,7 +408,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000162481749-ai-analyst-bi",
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-20T07:33:22.575Z",
-      "checkedAt": "2026-12-22T06:53:25.675Z",
+      "checkedAt": "2026-12-23T06:20:30.914Z",
       "status": "active"
     },
     {
@@ -428,7 +428,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02681421/Senior-Data-Analyst-Analytics-Data-Insights",
       "source": "Phenom",
       "collectedAt": "2026-12-19T05:31:06.665Z",
-      "checkedAt": "2026-12-22T06:53:25.675Z",
+      "checkedAt": "2026-12-23T06:20:30.914Z",
       "status": "active"
     },
     {
@@ -872,6 +872,26 @@
       "status": "expired"
     },
     {
+      "id": "smartrecruiters:NielsenIQ:744000167999229",
+      "company": "NielsenIQ",
+      "logo": "/brands/nielseniq.png",
+      "title": "Principal Data Operations Analyst (Team Coordinator/Team Handling)",
+      "category": "Retail Data Analyst",
+      "description": "Responsibilities:\nBAU Production (Expert-Level Execution)\nPerform advanced data coding, data matching, and transformation tasks.\nRun thorough quality checks to ensure data accuracy and consistency.\nAudit the applied stakeholder-requested changes to datasets with precision.\nEnsure timely and accurate delivery of data outputs as per SLAs.\nOwnership of Production Workflow\nMaintain and audit team trackers to monitor task completion and quality.\nEnsure all production activities are documented and compliant with process standards.\nIssue Resolution s RCA\nLead investigations into data or delivery issues and conduct Root Cause Analysis (RCA).\nCollaborate with the team to implement corrective and…",
+      "experience": "4+ years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-19T12:35:25.479Z",
+      "deadline": null,
+      "location": "Gurgaon, HR, India",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167999229-principal-data-operations-analyst-team-coordinator-team-handling-",
+      "source": "SmartRecruiters",
+      "collectedAt": "2026-12-20T05:25:30.363Z",
+      "checkedAt": "2026-12-22T06:53:25.675Z",
+      "status": "expired"
+    },
+    {
       "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02712176",
       "company": "Lowe's",
       "logo": "/brands/lowes.png",
@@ -909,46 +929,6 @@
       "source": "Workday",
       "collectedAt": "2026-10-16T04:45:50.889Z",
       "checkedAt": "2026-12-11T15:29:12.992Z",
-      "status": "expired"
-    },
-    {
-      "id": "smartrecruiters:NielsenIQ:744000165078926",
-      "company": "NielsenIQ",
-      "logo": "/brands/nielseniq.png",
-      "title": "Senior Data Operations Analyst",
-      "category": "Retail Data Analyst",
-      "description": "Job Description\nActs as point-of contact between Operations and internal client services / clients to manage E2E operational queries and support to clients. Act as secondary point of contact in the absence of team lead in managing E2E operational queries and deliverables. Delivers databases and outputs based on client specifications on time and at expected quality as well as engaging with stakeholders\nAccountable for managing e2e NIQ’s Statistical Operations processes with a goal of delivering high quality and on-time data to clients according to SLAs for assigned\ncountries. This would also include extensive data analysis using statistical/mathematical techniques.\nSupport addressing client…",
-      "experience": "2 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-12-03T15:53:55.330Z",
-      "deadline": null,
-      "location": "Vadodara, GJ, India",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165078926-senior-data-operations-analyst",
-      "source": "SmartRecruiters",
-      "collectedAt": "2026-12-04T01:16:49.059Z",
-      "checkedAt": "2026-12-08T11:03:46.672Z",
-      "status": "expired"
-    },
-    {
-      "id": "smartrecruiters:NielsenIQ:744000164787269",
-      "company": "NielsenIQ",
-      "logo": "/brands/nielseniq.png",
-      "title": "Principal Data Operations Analyst - IV",
-      "category": "Retail Data Analyst",
-      "description": "ABOUT THIS JOB \nPlanning, Controlling, Technical process support and Coordination for the BAU Support, Global & Local initiatives implementation, E2E production & delivery process by liaising with multiple stakeholders and ensuring SLAs are met. (Input Validation)\nRESPONSIBILITIES\nManage E2E coordination within Operations teams to ensure BAU / Project deliverables are delivered as per the agreed SLA\nLiaising with Transformation, BAU, PMO & all other required functions to achieve Standardization, Harmonization KPIs for the county/region\nRun the daily team meeting, weekly BAU support meeting, Monthly report out to stakeholders with the progress\nSupport BAU in DOT calls and maintaining…",
-      "experience": "2–4 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-12-02T12:45:27.870Z",
-      "deadline": null,
-      "location": "Vadodara, GJ, India",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164787269-principal-data-operations-analyst-iv",
-      "source": "SmartRecruiters",
-      "collectedAt": "2026-12-02T21:47:38.787Z",
-      "checkedAt": "2026-12-08T11:03:46.672Z",
       "status": "expired"
     },
     {
