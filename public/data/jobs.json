@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:37:13.987Z",
+  "generatedAt": "2026-12-26T06:20:56.744Z",
   "sources": [
     {
       "company": "Target",
@@ -13,7 +13,7 @@
       "platform": "Phenom",
       "url": "https://talent.lowes.com/in/en",
       "ok": true,
-      "jobs": 9
+      "jobs": 10
     },
     {
       "company": "TJX",
@@ -26,7 +26,7 @@
       "company": "Dollar Tree",
       "platform": "Workday",
       "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
@@ -82,7 +82,7 @@
       "company": "P&G",
       "platform": "Workday",
       "url": "https://pg.wd5.myworkdayjobs.com/1000",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
@@ -117,14 +117,14 @@
       "company": "AB InBev",
       "platform": "Workday",
       "url": "https://abinbev.wd1.myworkdayjobs.com/IND",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
       "company": "Kimberly-Clark",
       "platform": "Workday",
       "url": "https://kimberlyclark.wd1.myworkdayjobs.com/GLOBAL",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
@@ -152,14 +152,14 @@
       "company": "Fractal (campus hiring)",
       "platform": "Workday",
       "url": "https://fractal.wd1.myworkdayjobs.com/campuscareersite",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
       "company": "Fractal",
       "platform": "Workday",
       "url": "https://fractal.wd1.myworkdayjobs.com/Careers",
-      "ok": true,
+      "ok": false,
       "jobs": 0
     },
     {
@@ -171,6 +171,26 @@
     }
   ],
   "jobs": [
+    {
+      "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02674614",
+      "company": "Lowe's",
+      "logo": "/brands/lowes.png",
+      "title": "IND-Associate Analyst Supply Chain",
+      "category": "Supply Chain Analyst",
+      "description": "Responsibilities:</b></p><p><b>Core Responsibilities:</b></p><p>Collaborates with Supply Chain Planning, Network Optimization, Transportation and DC Ops teams to execute improvements to inbound flow for targeted product areas, supplier programs, and replenishment strategies.</p><p>Exceute and support Inventory depth and flow timing of freight </p><p>Support reset activity, seasonal build entry/exit, promotions by executing PLR packets </p><p>Extract data, reporting and analysis to generate business insights </p><p>Executes channel and flow startegies to aid more value to business Execute optimal casepack quantities to reduce excess inventory </p><p>Help and support Sr Analyst with data and…",
+      "experience": "1+ years",
+      "forFreshers": "yes",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-26",
+      "deadline": null,
+      "location": "Bengaluru, India",
+      "url": "https://talent.lowes.com/in/en/job/JR-02674614/IND-Associate-Analyst-Supply-Chain",
+      "source": "Phenom",
+      "collectedAt": "2026-12-26T06:20:56.744Z",
+      "checkedAt": "2026-12-26T06:20:56.744Z",
+      "status": "active"
+    },
     {
       "id": "phenom:https://talent.lowes.com/in/en/sitemap.xml:JR-02712639",
       "company": "Lowe's",
@@ -188,7 +208,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02712639/Sr-Analyst-Financial-Planning-Analysis",
       "source": "Phenom",
       "collectedAt": "2026-12-21T05:58:05.932Z",
-      "checkedAt": "2026-12-25T06:37:13.987Z",
+      "checkedAt": "2026-12-26T06:20:56.744Z",
       "status": "active"
     },
     {
@@ -208,7 +228,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02614343/IND-Analyst-Cost-Insights-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-12T20:05:45.545Z",
-      "checkedAt": "2026-12-25T06:37:13.987Z",
+      "checkedAt": "2026-12-26T06:20:56.744Z",
       "status": "active"
     },
     {
@@ -228,7 +248,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723435/Analyst-Category-Management-Item-Setup",
       "source": "Phenom",
       "collectedAt": "2026-12-08T11:03:46.672Z",
-      "checkedAt": "2026-12-25T06:37:13.987Z",
+      "checkedAt": "2026-12-26T06:20:56.744Z",
       "status": "active"
     },
     {
@@ -248,7 +268,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723440/Senior-Analyst-Merchandising-Category-Management",
       "source": "Phenom",
       "collectedAt": "2026-12-11T15:29:12.992Z",
-      "checkedAt": "2026-12-25T06:37:13.987Z",
+      "checkedAt": "2026-12-26T06:20:56.744Z",
       "status": "active"
     },
     {
@@ -268,7 +288,7 @@
       "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651837-senior-executive-growth-marketing-analytics",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-15T19:42:05.835Z",
-      "checkedAt": "2026-12-25T06:37:13.987Z",
+      "checkedAt": "2026-12-26T06:20:56.744Z",
       "status": "active"
     },
     {
@@ -288,7 +308,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02703400/Senior-Analyst-Pricing-Analytics",
       "source": "Phenom",
       "collectedAt": "2026-11-14T06:48:01.316Z",
-      "checkedAt": "2026-12-25T06:37:13.987Z",
+      "checkedAt": "2026-12-26T06:20:56.744Z",
       "status": "active"
     },
     {
@@ -308,7 +328,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166671434-sales-commission-data-governance-analyst",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-11T15:29:12.992Z",
-      "checkedAt": "2026-12-25T06:37:13.987Z",
+      "checkedAt": "2026-12-26T06:20:56.744Z",
       "status": "active"
     },
     {
@@ -328,7 +348,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166249649-principal-data-operations-analyst-python-and-cloud-experience-",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-10T14:40:04.766Z",
-      "checkedAt": "2026-12-25T06:37:13.987Z",
+      "checkedAt": "2026-12-26T06:20:56.744Z",
       "status": "active"
     },
     {
@@ -348,7 +368,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02651153/Analyst-Supply-Chain",
       "source": "Phenom",
       "collectedAt": "2026-10-30T06:06:39.215Z",
-      "checkedAt": "2026-12-25T06:37:13.987Z",
+      "checkedAt": "2026-12-26T06:20:56.744Z",
       "status": "active"
     },
     {
@@ -368,7 +388,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02671852/Analyst-BA-Pro-and-Services-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-31T06:00:21.737Z",
-      "checkedAt": "2026-12-25T06:37:13.987Z",
+      "checkedAt": "2026-12-26T06:20:56.744Z",
       "status": "active"
     },
     {
@@ -388,7 +408,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000162481749-ai-analyst-bi",
       "source": "SmartRecruiters",
       "collectedAt": "2026-11-20T07:33:22.575Z",
-      "checkedAt": "2026-12-25T06:37:13.987Z",
+      "checkedAt": "2026-12-26T06:20:56.744Z",
       "status": "active"
     },
     {
@@ -408,7 +428,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02681421/Senior-Data-Analyst-Analytics-Data-Insights",
       "source": "Phenom",
       "collectedAt": "2026-12-19T05:31:06.665Z",
-      "checkedAt": "2026-12-25T06:37:13.987Z",
+      "checkedAt": "2026-12-26T06:20:56.744Z",
       "status": "active"
     },
     {
@@ -909,26 +929,6 @@
       "source": "Phenom",
       "collectedAt": "2026-12-11T15:29:12.992Z",
       "checkedAt": "2026-12-14T14:37:37.699Z",
-      "status": "expired"
-    },
-    {
-      "id": "workday:https://target.wd5.myworkdayjobs.com/targetcareers:R0000431066",
-      "company": "Target",
-      "logo": "/brands/target.svg",
-      "title": "Data Analyst",
-      "category": "Retail Data Analyst",
-      "description": "About the Role Join the Data Analytics (DA) team at TII across domains such as Marketing and Digital, Merchandising, Supply Chain and Logistics, Store Operations, Finance and more. Here you'll collaborate with business leaders to turn data into insights that drive strategic decisions. You’ll be part of a fast-moving, high-impact environment focused on leveraging business intelligence and advanced analytics to solve real-world problems. This role combines technical expertise with business understanding to uncover and communicate actionable insights using cutting-edge statistical and analytical techniques. Behind one of the world’s best loved brands is a uniquely capable and brilliant team of…",
-      "experience": "2–6 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-12-11",
-      "deadline": "2026-12-14",
-      "location": "Bangalore, India",
-      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Data-Analyst_R0000431066",
-      "source": "Workday",
-      "collectedAt": "2026-10-16T04:45:50.889Z",
-      "checkedAt": "2026-12-11T15:29:12.992Z",
       "status": "expired"
     },
     {
