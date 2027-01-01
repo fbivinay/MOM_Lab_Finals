@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:58:03.652Z",
+  "generatedAt": "2027-01-01T07:22:31.393Z",
   "sources": [
     {
       "company": "Target",
@@ -26,7 +26,7 @@
       "company": "Dollar Tree",
       "platform": "Workday",
       "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
@@ -69,7 +69,7 @@
       "platform": "SmartRecruiters",
       "url": "https://careers.smartrecruiters.com/NielsenIQ",
       "ok": true,
-      "jobs": 2
+      "jobs": 3
     },
     {
       "company": "dunnhumby",
@@ -82,7 +82,7 @@
       "company": "P&G",
       "platform": "Workday",
       "url": "https://pg.wd5.myworkdayjobs.com/1000",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
@@ -117,14 +117,14 @@
       "company": "AB InBev",
       "platform": "Workday",
       "url": "https://abinbev.wd1.myworkdayjobs.com/IND",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
       "company": "Kimberly-Clark",
       "platform": "Workday",
       "url": "https://kimberlyclark.wd1.myworkdayjobs.com/GLOBAL",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
@@ -138,7 +138,7 @@
       "company": "C.H. Robinson",
       "platform": "Workday",
       "url": "https://chrobinson.wd5.myworkdayjobs.com/CHRobinson",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
@@ -152,14 +152,14 @@
       "company": "Fractal (campus hiring)",
       "platform": "Workday",
       "url": "https://fractal.wd1.myworkdayjobs.com/campuscareersite",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
       "company": "Fractal",
       "platform": "Workday",
       "url": "https://fractal.wd1.myworkdayjobs.com/Careers",
-      "ok": false,
+      "ok": true,
       "jobs": 0
     },
     {
@@ -188,7 +188,27 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02674614/IND-Associate-Analyst-Supply-Chain",
       "source": "Phenom",
       "collectedAt": "2026-12-26T06:20:56.744Z",
-      "checkedAt": "2026-12-31T06:58:03.652Z",
+      "checkedAt": "2027-01-01T07:22:31.393Z",
+      "status": "active"
+    },
+    {
+      "id": "smartrecruiters:NielsenIQ:744000169500299",
+      "company": "NielsenIQ",
+      "logo": "/brands/nielseniq.png",
+      "title": "AI Analyst, BI",
+      "category": "Retail Data Analyst",
+      "description": "Responsibilities\n1. AI and BI Automation Solution Ownership\nOwn the technical design, enhancement and ongoing evolution of AI-enabled BI automation capabilities.\nDevelop scalable solutions for report onboarding, scheduling, refresh, monitoring, quality validation and delivery.\nConvert manual BI processes into reusable and configurable automation workflows.\nDefine and maintain the technical roadmap with BI, Technology and business stakeholders.\nEvaluate AI and automation opportunities based on business value, feasibility, scalability and adoption potential.\nEnsure solutions can support multiple regions, clients, report types and BI hubs.\n2. Python and Application Engineering\nDesign and…",
+      "experience": "6–8 years",
+      "forFreshers": "no",
+      "employmentType": "Full-time",
+      "salary": null,
+      "postedAt": "2026-12-31T08:52:11.162Z",
+      "deadline": null,
+      "location": "Pune, MH, India",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169500299-ai-analyst-bi",
+      "source": "SmartRecruiters",
+      "collectedAt": "2027-01-01T07:22:31.393Z",
+      "checkedAt": "2027-01-01T07:22:31.393Z",
       "status": "active"
     },
     {
@@ -208,7 +228,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02614343/IND-Analyst-Cost-Insights-Reporting",
       "source": "Phenom",
       "collectedAt": "2026-10-12T20:05:45.545Z",
-      "checkedAt": "2026-12-31T06:58:03.652Z",
+      "checkedAt": "2027-01-01T07:22:31.393Z",
       "status": "active"
     },
     {
@@ -228,7 +248,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723435/Analyst-Category-Management-Item-Setup",
       "source": "Phenom",
       "collectedAt": "2026-12-08T11:03:46.672Z",
-      "checkedAt": "2026-12-31T06:58:03.652Z",
+      "checkedAt": "2027-01-01T07:22:31.393Z",
       "status": "active"
     },
     {
@@ -248,7 +268,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02723440/Senior-Analyst-Merchandising-Category-Management",
       "source": "Phenom",
       "collectedAt": "2026-12-11T15:29:12.992Z",
-      "checkedAt": "2026-12-31T06:58:03.652Z",
+      "checkedAt": "2027-01-01T07:22:31.393Z",
       "status": "active"
     },
     {
@@ -268,7 +288,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166671434-sales-commission-data-governance-analyst",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-11T15:29:12.992Z",
-      "checkedAt": "2026-12-31T06:58:03.652Z",
+      "checkedAt": "2027-01-01T07:22:31.393Z",
       "status": "active"
     },
     {
@@ -288,7 +308,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166249649-principal-data-operations-analyst-python-and-cloud-experience-",
       "source": "SmartRecruiters",
       "collectedAt": "2026-12-10T14:40:04.766Z",
-      "checkedAt": "2026-12-31T06:58:03.652Z",
+      "checkedAt": "2027-01-01T07:22:31.393Z",
       "status": "active"
     },
     {
@@ -308,7 +328,7 @@
       "url": "https://talent.lowes.com/in/en/job/JR-02651153/Analyst-Supply-Chain",
       "source": "Phenom",
       "collectedAt": "2026-10-30T06:06:39.215Z",
-      "checkedAt": "2026-12-31T06:58:03.652Z",
+      "checkedAt": "2027-01-01T07:22:31.393Z",
       "status": "active"
     },
     {
@@ -869,26 +889,6 @@
       "source": "Phenom",
       "collectedAt": "2026-12-15T19:42:05.835Z",
       "checkedAt": "2026-12-21T05:58:05.932Z",
-      "status": "expired"
-    },
-    {
-      "id": "smartrecruiters:NielsenIQ:744000162481749",
-      "company": "NielsenIQ",
-      "logo": "/brands/nielseniq.png",
-      "title": "AI Analyst, BI",
-      "category": "Retail Data Analyst",
-      "description": "Responsibilities\n1. AI and BI Automation Solution Ownership\nOwn the technical design, enhancement and ongoing evolution of AI-enabled BI automation capabilities.\nDevelop scalable solutions for report onboarding, scheduling, refresh, monitoring, quality validation and delivery.\nConvert manual BI processes into reusable and configurable automation workflows.\nDefine and maintain the technical roadmap with BI, Technology and business stakeholders.\nEvaluate AI and automation opportunities based on business value, feasibility, scalability and adoption potential.\nEnsure solutions can support multiple regions, clients, report types and BI hubs.\n2. Python and Application Engineering\nDesign and…",
-      "experience": "6–8 years",
-      "forFreshers": "no",
-      "employmentType": "Full-time",
-      "salary": null,
-      "postedAt": "2026-11-19T10:23:25.357Z",
-      "deadline": null,
-      "location": "Pune, MH, India",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000162481749-ai-analyst-bi",
-      "source": "SmartRecruiters",
-      "collectedAt": "2026-11-20T07:33:22.575Z",
-      "checkedAt": "2026-12-29T07:29:41.051Z",
       "status": "expired"
     },
     {
